@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Good Listner Caption Studio</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e0b12">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="description" content="Poetry, song aur story videos ke liye auto captions">
 <style>
@@ -36,7 +39,7 @@ small{color:var(--mut)}
 </style>
 </head>
 <body>
-<header><h1>🎬 Good Listner Studio</h1><p>Poetry • Song • Story — auto captions, effects aur filmy intro/outro</p></header>
+<header><h1>🎬 Good Listner Studio</h1><p>Poetry • Song • Story — auto captions, effects aur filmy intro/outro</p><button id="install" class="main">📲 App Install karo</button><div><small id="ihelp" hidden></small></div></header>
 <main>
 <section id="stage">
  <canvas id="cv" width="720" height="1280"></canvas>
@@ -263,6 +266,13 @@ document.addEventListener('visibilitychange',()=>{if(exporting&&document.hidden)
 const KEEP=['name','pre','tag','end','endsub','fx','fsize','pos','power','c1','c2','c3','src','out','size'];
 try{const s=JSON.parse(localStorage.getItem('gl')||'{}');KEEP.forEach(k=>{if(s[k]!=null)$(k).value=s[k]});$('size').onchange()}catch(e){}
 document.addEventListener('change',()=>{try{localStorage.setItem('gl',JSON.stringify(Object.fromEntries(KEEP.map(k=>[k,$(k).value]))))}catch(e){}});
+/* installable app */
+let ip=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e});
+addEventListener('appinstalled',()=>{$('install').hidden=true;$('ihelp').hidden=true});
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('install').hidden=true;
+$('install').onclick=async()=>{if(ip){const e=ip;ip=null;e.prompt();return}$('ihelp').hidden=false;$('ihelp').textContent=/iphone|ipad|ipod/i.test(navigator.userAgent)?'iPhone: Safari me Share button dabayein, phir "Add to Home Screen".':'Chrome ke ⋮ menu me "Install app" ya "Add to Home screen" dabayein. Pehle se install ho to apps me dekhein.'};
+if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(e=>console.warn(e));
 loop();
 </script>
 </body>
