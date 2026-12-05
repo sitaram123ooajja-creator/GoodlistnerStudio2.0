@@ -12,3 +12,9 @@ APP INSTALL
 DHYAN DEIN
 - Groq API key website ke box me hi paste karein, kisi file me nahi.
 - Auto caption ke liye internet chahiye.
+
+GITHUB UPDATE
+- Zip extract karein, repository me Add file > Upload files, saari files drag karein, Commit changes.
+
+SAHI CAPTION
+- Auto Caption ke baad apni sahi poetry paste karke 'match' button dabayein.

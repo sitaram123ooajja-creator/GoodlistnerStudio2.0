@@ -36,6 +36,34 @@ canvas{display:block;margin:auto;max-width:100%;max-height:70vh;background:#000;
 .cap{display:grid;grid-template-columns:70px 70px 1fr 38px;gap:5px;margin-bottom:5px}.cap input{width:100%;padding:6px}
 #caps{max-height:320px;overflow:auto}
 small{color:var(--mut)}
+@font-face{font-family:'Poppins';src:url('font-poppins-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Poppins';src:url('font-poppins-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Kalam';src:url('font-kalam-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Kalam';src:url('font-kalam-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Baloo 2';src:url('font-baloo-2-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Baloo 2';src:url('font-baloo-2-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Tillana';src:url('font-tillana-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Tillana';src:url('font-tillana-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Amita';src:url('font-amita-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Amita';src:url('font-amita-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Yatra One';src:url('font-yatra-one-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Yatra One';src:url('font-yatra-one-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Rozha One';src:url('font-rozha-one-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Rozha One';src:url('font-rozha-one-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Modak';src:url('font-modak-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Modak';src:url('font-modak-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Noto Sans Devanagari';src:url('font-noto-sans-devanagari-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Noto Sans Devanagari';src:url('font-noto-sans-devanagari-devanagari.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Great Vibes';src:url('font-great-vibes-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Dancing Script';src:url('font-dancing-script-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Satisfy';src:url('font-satisfy-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Pacifico';src:url('font-pacifico-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Lobster';src:url('font-lobster-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Playfair Display';src:url('font-playfair-display-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Cinzel Decorative';src:url('font-cinzel-decorative-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Bebas Neue';src:url('font-bebas-neue-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Anton';src:url('font-anton-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-height:300px;overflow:auto}.gal button{font-size:19px;line-height:1.5;overflow:hidden}.gal button.on{border-color:var(--gold);background:#3a2c18}
 </style>
 </head>
 <body>
@@ -63,18 +91,23 @@ small{color:var(--mut)}
   <label><input type="checkbox" id="auto" checked> File upload hote hi auto caption banao</label>
   <button class="main" id="gen" style="width:100%;margin-top:10px">✨ Auto Caption Generate karo</button>
   <small>Free engine pehli baar model download karta hai (kuch sau MB tak). Wifi use karein.</small>
+  <label><input type="checkbox" id="fix" checked> AI se spelling sudharo (Groq)</label>
+  <label>Khaas shabd / naam (jo sahi likhe jane chahiye)</label><input type="text" id="hint" placeholder="jaise: Good Listner, ishq, tanhai">
   <label>Ek line me kitne words</label><input type="range" id="perline" min="1" max="8" value="4">
  </div>
  <div class="card"><h2>3. Captions edit / apni lyrics</h2>
   <div id="caps"><small>Abhi koi caption nahi.</small></div>
   <label>Apni poetry paste karein (har line alag)</label><textarea id="lyrics" rows="4"></textarea>
+  <button id="match" class="main" style="width:100%;margin-bottom:6px">🎯 Meri sahi lyrics ko awaaz se match karo (sabse accurate)</button>
   <div class="row"><button id="spread">Auto time baant do</button><button id="tap">Tap sync shuru</button></div>
   <button id="tapnext" class="main" style="width:100%;margin-top:6px" hidden>Agli line (bolte hi dabayein)</button>
   <div class="row" style="margin-top:8px"><button id="srtout">SRT download</button><button id="addline">+ Line</button></div>
   <label>SRT file import</label><input type="file" id="srtin" accept=".srt">
  </div>
  <div class="card"><h2>4. Font aur style</h2>
-  <label>Caption font</label><select id="font"></select>
+  <label>⭐ Attractive fonts (dabate hi lag jayega)</label><div class="gal" id="gal"></div>
+  <label>Ready style</label><div class="row" id="presets"></div>
+  <label>Caption font (poori list)</label><select id="font"></select>
   <label>Koi bhi Google Font ka naam likh kar jodein</label><div class="row"><input type="text" id="gname" placeholder="jaise Lobster Two"><button id="gadd" style="flex:0">Add</button></div>
   <label>Apni font file (.ttf .otf .woff)</label><input type="file" id="ffile" accept=".ttf,.otf,.woff,.woff2">
   <label>Caption effect</label><select id="fx"></select>
@@ -105,10 +138,14 @@ const FONTS=['Poppins','Montserrat','Bebas Neue','Anton','Oswald','Playfair Disp
 'Noto Sans Devanagari','Noto Serif Devanagari','Hind','Mukta','Baloo 2','Kalam','Amita','Yatra One','Rozha One','Tillana','Teko','Khand','Rajdhani','Karma','Eczar','Martel','Gotu','Sahitya','Kurale','Modak','Sura','Palanquin Dark','Laila','Glegoo','Arya','Ranga','Dekko'];
 const loaded=new Set();
 function addFontOption(n,sel){for(const s of[$('font'),$('tfont')])if(![...s.options].some(o=>o.value===n))s.add(new Option(n,n));if(sel)$(sel).value=n}
-async function loadFont(n){if(!loaded.has(n)){loaded.add(n);const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+encodeURIComponent(n).replace(/%20/g,'+')+'&display=swap';await new Promise(r=>{l.onload=r;l.onerror=()=>{loaded.delete(n);r()};document.head.append(l)})}try{await document.fonts.load(`40px "${n}"`,'Aa कख')}catch(e){}}
+const BUNDLED=["Poppins", "Kalam", "Baloo 2", "Tillana", "Amita", "Yatra One", "Rozha One", "Modak", "Noto Sans Devanagari", "Great Vibes", "Dancing Script", "Satisfy", "Pacifico", "Lobster", "Playfair Display", "Cinzel Decorative", "Bebas Neue", "Anton"];
+async function loadFont(n){if(!BUNDLED.includes(n)&&!loaded.has(n)){loaded.add(n);const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+encodeURIComponent(n).replace(/%20/g,'+')+'&display=swap';await new Promise(r=>{l.onload=r;l.onerror=()=>{loaded.delete(n);r()};document.head.append(l)})}try{await document.fonts.load(`40px "${n}"`,'Aa कख')}catch(e){}}
 FONTS.forEach(n=>addFontOption(n));$('font').value='Poppins';$('tfont').value='Cinzel Decorative';
 const ff=n=>`"${n}","Noto Sans Devanagari",sans-serif`;
-$('font').onchange=e=>loadFont(e.target.value);$('tfont').onchange=e=>loadFont(e.target.value);
+function mark(){for(const b of $('gal').children)b.className=b.dataset.f===$('font').value?'on':''}
+function pick(n){$('font').value=n;loadFont(n);mark();$('font').dispatchEvent(new Event('input',{bubbles:true}))}
+for(const n of BUNDLED){const b=document.createElement('button');b.dataset.f=n;b.textContent=['Poppins','Kalam','Baloo 2','Tillana','Amita','Yatra One','Rozha One','Modak','Noto Sans Devanagari'].includes(n)?n+' • शब्द':n;b.style.fontFamily=`"${n}"`;b.onclick=()=>{pick(n);keep()};$('gal').append(b)}
+$('font').onchange=e=>{loadFont(e.target.value);mark()};$('tfont').onchange=e=>loadFont(e.target.value);
 ['Poppins','Cinzel Decorative','Noto Sans Devanagari','Great Vibes'].forEach(loadFont);
 $('gadd').onclick=async()=>{const n=$('gname').value.trim();if(!n)return;await loadFont(n);if(!loaded.has(n))return say('Ye font nahi mila. Spelling check karein.');addFontOption(n,'font');say(n+' jud gaya')};
 $('ffile').onchange=async e=>{const f=e.target.files[0];if(!f)return;const n=f.name.replace(/\.\w+$/,'');try{const face=new FontFace(n,await f.arrayBuffer());await face.load();document.fonts.add(face);loaded.add(n);addFontOption(n,'font');say(n+' font lag gaya')}catch(err){say('Font file kharab hai.')}};
@@ -131,41 +168,55 @@ function roman(word){return word.normalize('NFD').replace(/[ऀ-ॿ]+/g,w=>{if(C
  return u.map(q=>q.c+q.v+(q.n||'')).join('')})}
 /* state */
 let wantGen=false,words=[],lines=[],media=null,isVideo=false,file=null,bg=null,busy=false,exporting=false;
-const show=w=>$('out').value==='hinglish'?roman(w.t):w.t;
+const show=w=>$('out').value==='hinglish'?(w.r||roman(w.t)):w.t;
+let heard=[];
 const dur=()=>media&&isFinite(media.duration)?media.duration:10;
 function group(){const n=+$('perline').value;lines=[];let cur=[];for(const w of words){const last=cur[cur.length-1];if(cur.length&&(cur.length>=n||w.s-last.e>0.8||/[.?!।]$/.test(last.t)||w.brk!==last.brk)){lines.push(cur);cur=[]}cur.push(w)}if(cur.length)lines.push(cur);lines=lines.map(a=>({s:a[0].s,e:a[a.length-1].e,w:a}));list()}
 function spreadWords(text,s,e,brk){const p=text.trim().split(/\s+/).filter(Boolean),tot=p.reduce((a,b)=>a+b.length+1,0);let t=s;return p.map(q=>{const d=(e-s)*(q.length+1)/tot,o={t:q,s:t,e:t+d,brk};t+=d;return o})}
 function sync(){words=lines.flatMap(l=>l.w)}
 function list(){const c=$('caps');c.innerHTML=lines.length?'':'<small>Abhi koi caption nahi.</small>';lines.forEach((l,i)=>{const d=document.createElement('div');d.className='cap';const mk=(v,type)=>{const e=document.createElement('input');e.type=type;e.value=v;if(type==='number')e.step=0.1;d.append(e);return e};const a=mk(l.s.toFixed(2),'number'),b=mk(l.e.toFixed(2),'number'),t=mk(l.w.map(show).join(' '),'text');const del=document.createElement('button');del.textContent='✕';d.append(del);
- const apply=textChanged=>{const s=Math.max(0,+a.value||0),e=Math.max(s+0.1,+b.value||0);if(textChanged){const p=t.value.trim().split(/\s+/);if(p.length===l.w.length&&s===l.s&&e===l.e)l.w.forEach((w,j)=>{if(show(w)!==p[j])w.t=p[j]});else l.w=spreadWords(t.value,s,e,l.w[0]?.brk??i)}else{const k=(e-s)/Math.max(.01,l.e-l.s);l.w.forEach(w=>{w.s=s+(w.s-l.s)*k;w.e=s+(w.e-l.s)*k})}l.s=s;l.e=e;sync()};
+ const apply=textChanged=>{const s=Math.max(0,+a.value||0),e=Math.max(s+0.1,+b.value||0);if(textChanged){const p=t.value.trim().split(/\s+/);if(p.length===l.w.length&&s===l.s&&e===l.e)l.w.forEach((w,j)=>{if(show(w)!==p[j]){w.t=p[j];delete w.r}});else l.w=spreadWords(t.value,s,e,l.w[0]?.brk??i)}else{const k=(e-s)/Math.max(.01,l.e-l.s);l.w.forEach(w=>{w.s=s+(w.s-l.s)*k;w.e=s+(w.e-l.s)*k})}l.s=s;l.e=e;sync()};
  a.onchange=b.onchange=()=>apply(false);t.onchange=()=>apply(true);del.onclick=()=>{lines.splice(i,1);sync();list()};c.append(d)})}
 $('perline').oninput=group;$('out').onchange=()=>{list();if($('out').value==='english'&&words.length)say('English ke liye dobara Generate dabayein.')};
 /* upload */
-$('file').onchange=e=>{const f=e.target.files[0];if(!f||exporting)return;file=f;if(media){media.pause();URL.revokeObjectURL(media.src)}isVideo=f.type.startsWith('video')||/\.(mp4|mov|webm|mkv|m4v)$/i.test(f.name);media=document.createElement(isVideo?'video':'audio');media.playsInline=true;media.preload='auto';media.src=URL.createObjectURL(f);media.node=null;media.onloadeddata=()=>{say('File ready. Auto Caption dabayein.');if(wantGen||$('auto').checked){wantGen=false;$('gen').click()}};media.onerror=()=>say('Ye file browser me nahi chal rahi. MP4 ya MP3 try karein.');words=[];lines=[];list()};
+$('file').onchange=e=>{const f=e.target.files[0];if(!f||exporting)return;file=f;if(media){media.pause();URL.revokeObjectURL(media.src)}isVideo=f.type.startsWith('video')||/\.(mp4|mov|webm|mkv|m4v)$/i.test(f.name);media=document.createElement(isVideo?'video':'audio');media.playsInline=true;media.preload='auto';media.src=URL.createObjectURL(f);media.node=null;media.onloadeddata=()=>{say('File ready. Auto Caption dabayein.');if(wantGen||$('auto').checked){wantGen=false;$('gen').click()}};media.onerror=()=>say('Ye file browser me nahi chal rahi. MP4 ya MP3 try karein.');words=[];lines=[];heard=[];list()};
 $('bgimg').onchange=e=>{const f=e.target.files[0];if(!f)return;const i=new Image();i.onload=()=>bg=i;i.src=URL.createObjectURL(f)};
 try{$('key').value=localStorage.getItem('gl_key')||''}catch(e){}
 function keepKey(){try{const k=$('key').value.trim();if($('remember').checked&&k)localStorage.setItem('gl_key',k);else localStorage.removeItem('gl_key')}catch(e){}}
 $('key').oninput=$('remember').onchange=keepKey;
 $('engine').onchange=()=>$('keybox').hidden=$('engine').value!=='groq';
 /* transcription */
-async function audio16k(){const ac=new AudioContext();const buf=await ac.decodeAudioData(await file.arrayBuffer());ac.close();const oc=new OfflineAudioContext(1,Math.ceil(buf.duration*16000),16000),s=oc.createBufferSource();s.buffer=buf;s.connect(oc.destination);s.start();return(await oc.startRendering()).getChannelData(0)}
+async function audio16k(){const ac=new AudioContext();const buf=await ac.decodeAudioData(await file.arrayBuffer());ac.close();const oc=new OfflineAudioContext(1,Math.ceil(buf.duration*16000),16000),s=oc.createBufferSource();s.buffer=buf;s.connect(oc.destination);s.start();const d=(await oc.startRendering()).getChannelData(0);let pk=0;for(const v of d)pk=Math.max(pk,Math.abs(v));if(pk>.02){const k=Math.min(8,.95/pk);for(let i=0;i<d.length;i++)d[i]*=k}return d}
 function chunks(a){const R=16000,out=[];let i=0;while(i<a.length){let end=Math.min(a.length,i+28*R);if(end<a.length){let best=1e9,at=end;for(let p=i+18*R;p<end-1600;p+=800){let s=0;for(let k=p;k<p+1600;k+=4)s+=a[k]*a[k];if(s<best){best=s;at=p+800}}end=at}out.push([i,end]);i=end}return out}
 function silent(a){let s=0;for(let k=0;k<a.length;k+=8)s=Math.max(s,Math.abs(a[k]));return s<0.01}
 function wav(a){const b=new DataView(new ArrayBuffer(44+a.length*2)),w=(o,s)=>[...s].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));w(0,'RIFF');b.setUint32(4,36+a.length*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,16000,true);b.setUint32(28,32000,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,a.length*2,true);for(let i=0;i<a.length;i++)b.setInt16(44+i*2,Math.max(-1,Math.min(1,a[i]))*32767,true);return new Blob([b],{type:'audio/wav'})}
 const pipes={},wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function localPipe(size){if(pipes[size])return pipes[size];const T=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.6');T.env.allowLocalModels=false;return pipes[size]=await T.pipeline('automatic-speech-recognition',`onnx-community/whisper-${size}_timestamped`,{device:'wasm',dtype:'q8',progress_callback:p=>{if(p.status==='progress'&&/onnx/.test(p.file))say(`Model download: ${Math.round(p.progress)}%`)}})}
-async function groq(blob,translate,lang,tries=0){const f=new FormData();f.append('file',blob,'a.wav');f.append('model',translate?'whisper-large-v3':'whisper-large-v3-turbo');f.append('response_format','verbose_json');if(!translate){f.append('language',lang);f.append('timestamp_granularities[]','word');f.append('timestamp_granularities[]','segment')}let r;try{r=await fetch('https://api.groq.com/openai/v1/audio/'+(translate?'translations':'transcriptions'),{method:'POST',headers:{Authorization:'Bearer '+$('key').value.trim()},body:f})}catch(e){if(tries<2){await wait(2000);return groq(blob,translate,lang,tries+1)}throw Error('Groq se connection nahi hua')}if((r.status===429||r.status>=500)&&tries<4){const s=Math.min(65,+r.headers.get('retry-after')||5*(tries+1));say(`Server busy hai, ${s} second me dobara try...`);await wait(s*1000);return groq(blob,translate,lang,tries+1)}if(!r.ok)throw Error(r.status===401?'API key galat hai':'Groq error '+r.status);return r.json()}
+async function groq(blob,translate,lang,tries=0){const f=new FormData();f.append('file',blob,'a.wav');f.append('model','whisper-large-v3');f.append('response_format','verbose_json');f.append('temperature','0');const hint=$('hint').value.trim().slice(0,200);const pr=translate?hint:lang==='hi'?'यह हिन्दी कविता, गीत या कहानी है। '+hint:hint;if(pr)f.append('prompt',pr);if(!translate){f.append('language',lang);f.append('timestamp_granularities[]','word');f.append('timestamp_granularities[]','segment')}let r;try{r=await fetch('https://api.groq.com/openai/v1/audio/'+(translate?'translations':'transcriptions'),{method:'POST',headers:{Authorization:'Bearer '+$('key').value.trim()},body:f})}catch(e){if(tries<2){await wait(2000);return groq(blob,translate,lang,tries+1)}throw Error('Groq se connection nahi hua')}if((r.status===429||r.status>=500)&&tries<4){const s=Math.min(65,+r.headers.get('retry-after')||5*(tries+1));say(`Server busy hai, ${s} second me dobara try...`);await wait(s*1000);return groq(blob,translate,lang,tries+1)}if(!r.ok)throw Error(r.status===401?'API key galat hai':'Groq error '+r.status);return r.json()}
 $('gen').onclick=async()=>{if(busy||exporting)return;if($('engine').value==='groq'&&!$('key').value.trim()){$('key').focus();$('key').scrollIntoView({block:'center'});return say('Pehle apni Groq API key box me paste karein (sirf ek baar).')}if(!file){wantGen=true;return $('file').click()}const lang=$('src').value,out=$('out').value;if(lang==='en'&&out!=='english')return say('English awaaz ke liye sirf English caption ban sakta hai.');const tr=lang==='hi'&&out==='english',eng=$('engine').value;busy=true;$('gen').disabled=true;const src=file;
  try{say('Audio nikal rahe hain...');const a=await audio16k(),parts=chunks(a),res=[];let model,note='';const load=async size=>{say('Free model load ho raha hai...');return localPipe(size)};if(eng!=='groq')model=await load(eng==='base'?'base':'small')
  for(let n=0;n<parts.length;n++){const[i,j]=parts[n],seg=a.slice(i,j),off=i/16000,len=(j-i)/16000;if(silent(seg))continue;say(`Caption ban rahe hain: part ${n+1}/${parts.length} (page thodi der atka lage to ruk jaiye)`);await new Promise(r=>setTimeout(r,30));const add=(t,s,e,b)=>{s=Math.min(len,Math.max(0,s??0));e=Math.min(len,Math.max(s+.08,e??len));t=t.trim();if(t)res.push({t,s:off+s,e:off+e,brk:b})};
   let g;if(!model)try{g=await groq(wav(seg),tr,lang)}catch(e){console.warn(e);note=` (Groq nahi chala: ${e.message}. Free engine use hua.)`;say('Groq nahi chala, free engine try kar rahe hain...');model=await load('small')}
   if(model){const r=await model(seg,{language:lang==='hi'?'hindi':'english',task:tr?'translate':'transcribe',return_timestamps:tr?true:'word'});for(const[k,c]of(r.chunks||[]).entries()){const[s,e]=c.timestamp;if(tr)spreadWords(c.text,s??0,e??len,n*1000+k).forEach(w=>add(w.t,w.s,w.e,w.brk));else add(c.text,s,e,n)}}
   else{const r=g;if(tr)(r.segments||[]).forEach((c,k)=>spreadWords(c.text,c.start,Math.min(c.end,len),n*1000+k).forEach(w=>add(w.t,w.s,w.e,w.brk)));else(r.words||[]).forEach(w=>add(w.word,w.start,w.end,n))}}
- if(src!==file)return;words=res;group();say(res.length?`✅ ${lines.length} caption lines ban gayi. Check karke galti sudhar lein.${note}`:'Koi awaaz samajh nahi aayi.'+note)}
+ if(src!==file)return;if(res.length&&!tr&&$('fix').checked&&$('key').value.trim()){say('AI spelling sudhar raha hai...');const ok=await polish(res,lang);if(!ok)note+=' (AI spelling sudhaar poora nahi ho paya.)'}if(src!==file)return;words=res;heard=res.map(w=>({...w}));group();say(res.length?`✅ ${lines.length} caption lines ban gayi. Check karke galti sudhar lein.${note}`:'Koi awaaz samajh nahi aayi.'+note)}
  catch(err){console.error(err);say('Caption nahi ban paya: '+err.message+'. Internet check karein ya dusra engine chunein.')}finally{busy=false;$('gen').disabled=false;if(src!==file&&$('auto').checked)$('gen').click()}};
+/* AI spelling correction: same word count, timing safe */
+async function chat(sys,user,tries=0){const r=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',headers:{Authorization:'Bearer '+$('key').value.trim(),'Content-Type':'application/json'},body:JSON.stringify({model:'openai/gpt-oss-120b',temperature:0,reasoning_effort:'low',response_format:{type:'json_object'},messages:[{role:'system',content:sys},{role:'user',content:user}]})});if(r.status===429&&tries<3){const s=Math.min(65,+r.headers.get('retry-after')||20);say(`AI limit: ${s} second ruk rahe hain...`);await wait(s*1000);return chat(sys,user,tries+1)}if(!r.ok)throw Error('AI '+r.status);return JSON.parse((await r.json()).choices[0].message.content)}
+async function polish(res,lang){let all=true;const sys='You proofread speech-to-text output of poetry, songs and stories. Input is JSON {"words":[...],"hints":"..."}. Fix only spelling and obvious mishearings using context and hints. Never add, remove, merge, split, reorder or translate words. Reply with JSON '+(lang==='hi'?'{"words":[...],"roman":[...]} where words is corrected Devanagari and roman is the same words in natural, popular Hinglish spelling (for example hai, nahi, zindagi, mohabbat, pyaar).':'{"words":[...]} in correct English.')+' Every array must have exactly the same length as the input.';
+ for(let i=0;i<res.length;i+=60){const part=res.slice(i,i+60);try{const o=await chat(sys,JSON.stringify({words:part.map(w=>w.t),hints:$('hint').value}));const good=a=>Array.isArray(a)&&a.length===part.length&&a.every(v=>typeof v==='string'&&v.trim()&&!/\s/.test(v.trim()));if(!good(o.words)){all=false;continue}part.forEach((w,j)=>{w.t=o.words[j].trim();if(lang==='hi'&&good(o.roman))w.r=o.roman[j].trim()})}catch(e){console.warn(e);all=false}}return all}
+/* correct lyrics + heard timing */
+const key_=t=>roman(t).toLowerCase().replace(/[^a-z0-9]/g,'').replace(/(.)\1+/g,'$1');
+function sim(a,b){if(!a||!b)return 0;const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]!==b[j-1]));p=t}}return 1-d[b.length]/Math.max(a.length,b.length)}
+function align(L,H,total){const A=[];L.forEach((l,i)=>l.split(/\s+/).forEach(t=>A.push({t,brk:i,k:key_(t)})));const B=H.map(w=>key_(w.t)),B2=H.map(w=>w.r?key_(w.r):''),n=A.length,m=B.length,S=Array.from({length:n+1},()=>new Float32Array(m+1)),P=Array.from({length:n+1},()=>new Uint8Array(m+1));for(let i=1;i<=n;i++){S[i][0]=-.4*i;P[i][0]=1}for(let j=1;j<=m;j++){S[0][j]=-.4*j;P[0][j]=2}
+ for(let i=1;i<=n;i++)for(let j=1;j<=m;j++){let v=S[i-1][j-1]+Math.max(sim(A[i-1].k,B[j-1]),sim(A[i-1].k,B2[j-1]))*2-.8,p=3;if(S[i-1][j]-.4>v){v=S[i-1][j]-.4;p=1}if(S[i][j-1]-.4>v){v=S[i][j-1]-.4;p=2}S[i][j]=v;P[i][j]=p}
+ let i=n,j=m,hit=0;while(i||j){const p=P[i][j];if(p===3){const a=A[i-1],h=H[j-1];if(Math.max(sim(a.k,B[j-1]),sim(a.k,B2[j-1]))>=.5){a.s=h.s;a.e=h.e;hit++}i--;j--}else if(p===1)i--;else j--}
+ for(let q=0;q<n;){if(A[q].s!=null){q++;continue}let z=q;while(z<n&&A[z].s==null)z++;let from=q?A[q-1].e:0,to=z<n?A[z].s:Math.min(total,(H[m-1]?.e??total)+(z-q)*.4);if(to-from<.15*(z-q)){if(q){q--;from=A[q].s}else if(z<n){to=A[z].e;z++}}const part=A.slice(q,z),len=part.reduce((c,a)=>c+a.t.length+1,0);let t=from;for(const a of part){const d=Math.max(0,to-from)*(a.t.length+1)/len;a.s=t;a.e=t+d;t+=d}q=z}
+ return{words:A.map(({t,s,e,brk})=>({t,s,e,brk})),hit:hit/n}}
 /* lyrics, tap sync, srt */
 const lyr=()=>$('lyrics').value.split('\n').map(s=>s.trim()).filter(Boolean);
 $('spread').onclick=()=>{const L=lyr();if(!L.length||!media)return say('File aur lyrics dono chahiye.');const tot=L.join('').length;let t=0;lines=L.map((s,i)=>{const d=dur()*s.length/tot,l={s:t,e:t+d,w:spreadWords(s,t,t+d,i)};t+=d;return l});sync();list()};
+$('match').onclick=()=>{const L=lyr();if(!L.length)return say('Pehle apni sahi poetry neeche box me paste karein.');if(busy)return say('Caption ban rahe hain, thoda rukiye.');if(!heard.length)return say('Pehle Auto Caption Generate karein, phir match dabayein.');const o=align(L,heard,dur());if(o.hit<.25)return say('Lyrics awaaz se match nahi hui. Language check karein ya Tap sync use karein.');words=o.words;const by=[];for(const w of words)(by[w.brk]=by[w.brk]||[]).push(w);lines=by.filter(Boolean).map(a=>({s:a[0].s,e:a[a.length-1].e,w:a}));list();say(`✅ Aapki lyrics lag gayi (${Math.round(o.hit*100)}% words awaaz se match). Timing ek baar check karein.`)};
 let tapQ=null,tapI=0;
 $('tap').onclick=()=>{if(!lyr().length||!media)return say('File aur lyrics dono chahiye.');tapQ=lyr();tapI=0;lines=[];words=[];list();media.currentTime=0;play();$('tapnext').hidden=false;say('Pehli line bolte hi button dabayein.')};
 function close_(t){const l=lines[lines.length-1];if(l&&l.open){l.e=Math.max(l.s+.2,t);l.w=spreadWords(l.text,l.s,l.e,l.i);l.open=false}}
@@ -262,10 +313,14 @@ $('export').onclick=async()=>{if(!media)return say('Pehle file upload karein.');
  catch(e){console.error(e);say('Export fail: '+e.message);if(rec&&rec.state!=='inactive')rec.stop()}finally{exporting=false;seg=null;media.onended=null;media.pause();stopTones();lock.forEach(i=>$(i).disabled=false);$('cancel').hidden=true}};
 $('cancel').onclick=()=>{cancelled=true;seg=null;abort&&abort()};
 document.addEventListener('visibilitychange',()=>{if(exporting&&document.hidden){cancelled=true;seg=null;abort&&abort()}});
+/* ready styles */
+const PRE={'📜 Shayari':['Kalam','fade','#fff7e0','#ffd27a','#ff8c42'],'💖 Romantic':['Dancing Script','karaoke','#ffffff','#ff7aa8','#ff3d7f'],'🎬 Filmy':['Rozha One','gold','#fff2c4','#ffd23f','#ffae00'],'🌧 Barish':['Amita','rain','#e8f4ff','#7fd0ff','#3d8bff'],'🔥 Josh':['Anton','pop','#ffffff','#ffea00','#ff3d00']};
+for(const[n,v]of Object.entries(PRE)){const b=document.createElement('button');b.textContent=n;b.onclick=()=>{pick(v[0]);$('fx').value=v[1];$('c1').value=v[2];$('c2').value=v[3];$('c3').value=v[4];keep();say(n+' style lag gaya')};$('presets').append(b)}
 /* remember settings */
-const KEEP=['name','pre','tag','end','endsub','fx','fsize','pos','power','c1','c2','c3','src','out','size'];
+const KEEP=['font','hint','name','pre','tag','end','endsub','fx','fsize','pos','power','c1','c2','c3','src','out','size'];
 try{const s=JSON.parse(localStorage.getItem('gl')||'{}');KEEP.forEach(k=>{if(s[k]!=null)$(k).value=s[k]});$('size').onchange()}catch(e){}
-document.addEventListener('change',()=>{try{localStorage.setItem('gl',JSON.stringify(Object.fromEntries(KEEP.map(k=>[k,$(k).value]))))}catch(e){}});
+function keep(){try{localStorage.setItem('gl',JSON.stringify(Object.fromEntries(KEEP.map(k=>[k,$(k).value]))))}catch(e){}}
+document.addEventListener('change',keep);loadFont($('font').value);mark();
 /* installable app */
 let ip=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e});
