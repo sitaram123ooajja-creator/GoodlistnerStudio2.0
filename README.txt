@@ -18,3 +18,8 @@ GITHUB UPDATE
 
 SAHI CAPTION
 - Auto Caption ke baad apni sahi poetry paste karke 'match' button dabayein.
+
+NAYA (v4)
+- 17 background scenes, Auto mode scene aur rang khud badalta hai.
+- Intro aur ending ke 9 alag themes, dono alag chun sakte hain.
+- Apni background videos ek se zyada daal sakte hain.
