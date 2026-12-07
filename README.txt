@@ -23,3 +23,7 @@ NAYA (v4)
 - 17 background scenes, Auto mode scene aur rang khud badalta hai.
 - Intro aur ending ke 9 alag themes, dono alag chun sakte hain.
 - Apni background videos ek se zyada daal sakte hain.
+
+NAYA (v5)
+- 32 caption templates (alag card me), file box naya, 25 background scenes, 17 intro/ending themes.
+- Naya effect: Glow + Rain Drop (rang, glow, drops customize ho sakte hain).
