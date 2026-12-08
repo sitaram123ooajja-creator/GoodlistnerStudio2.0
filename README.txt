@@ -27,3 +27,10 @@ NAYA (v4)
 NAYA (v5)
 - 32 caption templates (alag card me), file box naya, 25 background scenes, 17 intro/ending themes.
 - Naya effect: Glow + Rain Drop (rang, glow, drops customize ho sakte hain).
+
+NAYA (v6)
+- Intro aur ending ke 17 alag design, har ek ke apne unique fonts, alag font aur sound ka option.
+- 10 filmy sound effects (intro aur ending ke liye alag chun sakte hain).
+- Video download Ultra Full HD 1080p (1080x1920), high bitrate.
+- Website theme: Dark/Light, 10 background, apne rang ya photo, accent rang.
+- Owner: Krishna Chourasiya
