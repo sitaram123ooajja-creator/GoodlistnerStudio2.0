@@ -34,3 +34,12 @@ NAYA (v6)
 - Video download Ultra Full HD 1080p (1080x1920), high bitrate.
 - Website theme: Dark/Light, 10 background, apne rang ya photo, accent rang.
 - Owner: Krishna Chourasiya
+
+NAYA (v7)
+- Micro-vocal mode: dheemi awaaz ko tez karna, music se awaaz alag pakadna, kamzor/chhute hisse dobara sunna,
+  galat (hallucination) lines hatana, aur shabd ka time awaaz ke shuru se milana.
+
+NAYA (v8)
+- Gaane ki repeat hone wali line (chorus) ab dobara bhi caption banti hai; chhuti hui repeat line apne aap dhoondhi jati hai.
+- Har caption line ke paas 🔁 button: line ko dobara jodne ke liye (time khud theek karein).
+- Naya professional app icon.
