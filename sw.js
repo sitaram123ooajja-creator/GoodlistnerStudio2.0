@@ -1,5 +1,5 @@
 // Network pehle, internet na ho to saved copy
-const CACHE='gl-v8';
+const CACHE='gl-v9';
 const FILES=['./','index.html','manifest.webmanifest','favicon.svg','icon-192.png','icon-512.png','apple-touch-icon.png','font-poppins-latin.woff2','font-poppins-devanagari.woff2','font-kalam-latin.woff2','font-kalam-devanagari.woff2','font-baloo-2-latin.woff2','font-baloo-2-devanagari.woff2','font-tillana-latin.woff2','font-tillana-devanagari.woff2','font-amita-latin.woff2','font-amita-devanagari.woff2','font-yatra-one-latin.woff2','font-yatra-one-devanagari.woff2','font-rozha-one-latin.woff2','font-rozha-one-devanagari.woff2','font-modak-latin.woff2','font-modak-devanagari.woff2','font-noto-sans-devanagari-latin.woff2','font-noto-sans-devanagari-devanagari.woff2','font-great-vibes-latin.woff2','font-dancing-script-latin.woff2','font-satisfy-latin.woff2','font-pacifico-latin.woff2','font-lobster-latin.woff2','font-playfair-display-latin.woff2','font-cinzel-decorative-latin.woff2','font-bebas-neue-latin.woff2','font-anton-latin.woff2'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)))});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));

@@ -43,3 +43,9 @@ NAYA (v8)
 - Gaane ki repeat hone wali line (chorus) ab dobara bhi caption banti hai; chhuti hui repeat line apne aap dhoondhi jati hai.
 - Har caption line ke paas 🔁 button: line ko dobara jodne ke liye (time khud theek karein).
 - Naya professional app icon.
+
+NAYA (v9)
+- Hook Trailer: 10 movie-trailer styles, apna font/rang/size/time/sound, cinema bars, flash, shake, film grain.
+- Auto Keymap: khaas shabd par apne aap emoji + rang + effect + zoom (map khud edit kar sakte hain).
+- 16:9 ULTRA HD 4K (3840x2160), 1440p, 4K 9:16, 4:5 size; Quality (Standard/High/Max) aur 30/60 fps.
+- Saare options alag tabs me (File, Auto Caption, Edit, Style, Hook, Keymap, Intro/End, Quality). "Sab" tab me sab ek saath.
