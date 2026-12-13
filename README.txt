@@ -49,3 +49,10 @@ NAYA (v9)
 - Auto Keymap: khaas shabd par apne aap emoji + rang + effect + zoom (map khud edit kar sakte hain).
 - 16:9 ULTRA HD 4K (3840x2160), 1440p, 4K 9:16, 4:5 size; Quality (Standard/High/Max) aur 30/60 fps.
 - Saare options alag tabs me (File, Auto Caption, Edit, Style, Hook, Keymap, Intro/End, Quality). "Sab" tab me sab ek saath.
+
+NAYA (v10)
+- 26 naye trending caption effects (Hormozi, CapCut box, Marker, Stomp, Elastic, Jelly, 3D flip, Retro 80s, Chrome, Comic, Glass, Pill, Shine, Neon flicker, Scatter, Echo, Slice...).
+- 12 naye trending display fonts (Bangers, Bungee, Luckiest Guy, Archivo Black...) - sab website ke saath bundled.
+- Motion Studio tab: 13 camera motions (audio-reactive bass zoom, beat zoom, whip, spin...), 7 line transitions, caption in/out motion, Viral preset.
+- Background tab: 18 naye animated scenes (Synthwave, Matrix, Hyperspace, Equalizer, Tunnel...), 11 naye screen effects, 9 colour looks.
+- 16 naye templates (total 48). Website UI me bhi modern motion.

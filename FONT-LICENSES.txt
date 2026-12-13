@@ -1833,3 +1833,8 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 
+
+
+==== Added in v10 (bundled trending display fonts) ====
+Bangers, Righteous, Bungee, Monoton, Black Ops One, Archivo Black, Titan One, Russo One, Press Start 2P, Fredoka: SIL Open Font License 1.1 (text above) - see each project's authors on fonts.google.com.
+Luckiest Guy, Permanent Marker: Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
