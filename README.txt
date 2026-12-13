@@ -61,3 +61,9 @@ NAYA (v11)
 - Har font effect ke upar continuous word motion (Rich, Float, Breathe, Bass pulse, Hop, Wave, Swing...). Motion tab me chunein.
 - Words ke beech gap aur lines ke beech gap sliders (Style tab). Default pehle se zyada, taaki padhna aasaan ho.
 - 8 naye modern intro/ending designs (Light Sweep, Liquid Glass, Cyber Decode, Split Shutter, Particle Assemble, Neon Switch-On, Social Profile, Kinetic Typography).
+
+NAYA (v12)
+- Light Sweep Cinema ki tagline ki galti theek (text ab sahi jagah centre me).
+- Social Profile Pop ab asli intro hai (Follow button sirf ending me).
+- 5 naye next-level intro + matching ending: Aurora Title Card, 3D Chrome Title, Voice Ring Studio, Ribbon Wipe Studio, Paper Cut Layers.
+  Teeno size (9:16, 16:9, 1:1) aur lambe naam par test kiye gaye.
