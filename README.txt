@@ -67,3 +67,8 @@ NAYA (v12)
 - Social Profile Pop ab asli intro hai (Follow button sirf ending me).
 - 5 naye next-level intro + matching ending: Aurora Title Card, 3D Chrome Title, Voice Ring Studio, Ribbon Wipe Studio, Paper Cut Layers.
   Teeno size (9:16, 16:9, 1:1) aur lambe naam par test kiye gaye.
+
+NAYA (v13)
+- 🚀 36 Motion Templates (Style tab): har template ka apna font, effect, rang, background, camera motion, transition, hook style+sound, keymap, intro/ending aur motion graphics. 🎲 Random button bhi hai. Hook text khali ho to template ka hook text lagta hai.
+- 🎬 Motion Graphics layers (Background tab): peeche - light rays, floating shapes, neon running border, corner brackets, film strip, audio wave bars, light sweep, beat rings, synth grid, glow blobs. Aage - progress bar, ticker, name lower-third, follow pill, pop stickers, LIVE badge, timer, floating likes. Lite mode me kam load.
+- Fix: line-change detection ab unsorted/edited lines par bhi sahi chalta hai.
