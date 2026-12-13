@@ -56,3 +56,8 @@ NAYA (v10)
 - Motion Studio tab: 13 camera motions (audio-reactive bass zoom, beat zoom, whip, spin...), 7 line transitions, caption in/out motion, Viral preset.
 - Background tab: 18 naye animated scenes (Synthwave, Matrix, Hyperspace, Equalizer, Tunnel...), 11 naye screen effects, 9 colour looks.
 - 16 naye templates (total 48). Website UI me bhi modern motion.
+
+NAYA (v11)
+- Har font effect ke upar continuous word motion (Rich, Float, Breathe, Bass pulse, Hop, Wave, Swing...). Motion tab me chunein.
+- Words ke beech gap aur lines ke beech gap sliders (Style tab). Default pehle se zyada, taaki padhna aasaan ho.
+- 8 naye modern intro/ending designs (Light Sweep, Liquid Glass, Cyber Decode, Split Shutter, Particle Assemble, Neon Switch-On, Social Profile, Kinetic Typography).
