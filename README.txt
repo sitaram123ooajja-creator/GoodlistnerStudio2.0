@@ -72,3 +72,10 @@ NAYA (v13)
 - 🚀 36 Motion Templates (Style tab): har template ka apna font, effect, rang, background, camera motion, transition, hook style+sound, keymap, intro/ending aur motion graphics. 🎲 Random button bhi hai. Hook text khali ho to template ka hook text lagta hai.
 - 🎬 Motion Graphics layers (Background tab): peeche - light rays, floating shapes, neon running border, corner brackets, film strip, audio wave bars, light sweep, beat rings, synth grid, glow blobs. Aage - progress bar, ticker, name lower-third, follow pill, pop stickers, LIVE badge, timer, floating likes. Lite mode me kam load.
 - Fix: line-change detection ab unsorted/edited lines par bhi sahi chalta hai.
+
+NAYA (v14)
+- Caption box/pill hata diya: "📦 box hata ke lagao" (default ON) - pill/box-highlight/glass style templates me automatically bina box wale effect me badal jate hain, keymap badge bhi.
+- Motion Templates 36 se 60 ho gaye (Viral Shorts Red, Golden Hour, Thunder Impact, Cyberpunk Rain, Bollywood Filmy, Diwali Diya, Ghazal Night, Fire Rap, Magic Fantasy, Romantic Rain aur baaki).
+- ⚡ Auto Viral Edit (canvas ke neeche): caption ke shabdon se mood samajh ke template, background, hook, camera motion, intro/ending aur realistic mode khud lagata hai. Caption banne ke baad khud bhi lagta hai (tick se band kar sakte hain).
+- 📷 Realistic Cinema mode (Motion tab): handheld camera, asli film grain, bloom, light flicker, haze, lens vignette, anamorphic streak. Power slider ke saath.
+- Poori website ka graphic design upgrade: gradient title, glass cards, glowing buttons, selected chips glow, naye tabs.

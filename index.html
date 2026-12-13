@@ -110,6 +110,32 @@ h1{background:linear-gradient(90deg,var(--gold),#ff7ab6,var(--gold));background-
 canvas{transition:box-shadow .4s}body.playing canvas{box-shadow:0 0 46px rgba(242,193,78,.3)}
 #tabs button.on{animation:pop .35s}@keyframes pop{50%{transform:scale(1.08)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== v14 graphic design layer ===== */
+:root{--g2:#ff4d8d;--g3:#7c4dff}
+h1{background:linear-gradient(100deg,#f2c14e,#ff8ac0,#9d7bff,#f2c14e);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:hshine 8s linear infinite;font-size:34px;filter:drop-shadow(0 2px 14px rgba(242,193,78,.35))}
+@keyframes hshine{to{background-position:300% 0}}
+.card{position:relative;border-radius:18px;border:1px solid color-mix(in srgb,var(--line) 80%,var(--gold));background:linear-gradient(160deg,color-mix(in srgb,var(--card) 92%,#fff 3%),color-mix(in srgb,var(--card) 88%,transparent));box-shadow:0 6px 24px rgba(0,0,0,.22);overflow:hidden}
+.card::before{content:'';position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--g2),var(--g3));opacity:.85}
+h2{display:flex;align-items:center;gap:8px;font-size:17px;letter-spacing:.3px;padding-bottom:8px;border-bottom:1px dashed color-mix(in srgb,var(--line) 90%,transparent)}
+input,select,textarea{transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 28%,transparent)}
+button{border-radius:10px;background:linear-gradient(180deg,color-mix(in srgb,var(--inp) 92%,#fff 8%),var(--inp))}
+button:not(:disabled):hover{box-shadow:0 6px 16px rgba(0,0,0,.28);border-color:var(--gold)}
+.main{background:linear-gradient(120deg,var(--gold),#ffab5c 55%,var(--g2));color:#241500;border:0;box-shadow:0 6px 20px rgba(242,193,78,.35);position:relative;overflow:hidden}
+.main::after{content:'';position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:mtsh 3.6s infinite}
+.chips label{cursor:pointer;transition:all .18s;background:color-mix(in srgb,var(--inp) 70%,transparent)}
+.chips label:hover{border-color:var(--gold);transform:translateY(-1px)}
+.chips label:has(input:checked){background:linear-gradient(120deg,color-mix(in srgb,var(--gold) 30%,transparent),color-mix(in srgb,var(--g2) 28%,transparent));border-color:var(--gold);box-shadow:0 0 12px color-mix(in srgb,var(--gold) 35%,transparent)}
+input[type=range]{accent-color:var(--g2);height:26px}
+#tabs{border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.28);backdrop-filter:blur(10px)}
+#tabs button.on{background:linear-gradient(120deg,var(--gold),var(--g2));color:#1d1200;box-shadow:0 4px 14px rgba(255,77,141,.35)}
+canvas{border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06)}
+.tpl button{border-radius:14px;box-shadow:0 4px 12px rgba(0,0,0,.3);transition:transform .2s,box-shadow .2s}.tpl button:hover{box-shadow:0 10px 24px rgba(0,0,0,.45)}
+#hero{border:0;background:linear-gradient(135deg,rgba(242,193,78,.16),rgba(255,77,141,.16),rgba(124,77,255,.16));box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 55%,transparent),0 10px 30px rgba(255,77,141,.18);margin-top:12px}
+#hero h2{border:0;padding:0;margin-bottom:6px}#hero .main{width:100%;padding:14px;font-size:17px;border-radius:14px}
+::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--gold) 55%,transparent);border-radius:9px}::-webkit-scrollbar-track{background:transparent}
+@media(prefers-reduced-motion:reduce){h1,.main::after,.tpl button.mt::after{animation:none}}
 footer{text-align:center;padding:14px;color:var(--mut);font-size:13px}footer b{font:400 20px 'Great Vibes',cursive;color:var(--gold)}
 </style>
 </head>
@@ -139,6 +165,12 @@ footer{text-align:center;padding:14px;color:var(--mut);font-size:13px}footer b{f
   <small id="shinfo">Pehle final video banayein, phir share karein.</small>
  </div>
  <div class="row"><label><input type="checkbox" id="lite"> ⚡ Lite mode (lag kam)</label><button id="clear">🧹 Cache clear karo</button></div>
+<div class="card" id="hero"><h2>⚡ Auto Viral Edit (ek click me sab)</h2>
+  <button class="main" id="avedit">⚡ Auto Viral Edit lagao</button>
+  <label><input type="checkbox" id="avauto" checked> Caption banne ke baad khud lagao (template + hook + motion + realistic)</label>
+  <label><input type="checkbox" id="nobox" checked> 📦 Caption ko box/pill me mat rakho (box hata ke lagao)</label>
+  <small id="avinfo">Caption ke shabdon se mood samajh kar sahi template, background, hook aur camera motion khud chun leta hai.</small>
+ </div>
 </section>
 <section>
  <nav id="tabs"></nav>
@@ -180,7 +212,7 @@ footer{text-align:center;padding:14px;color:var(--mut);font-size:13px}footer b{f
   <div class="row" style="margin-top:8px"><button id="srtout">SRT download</button><button id="addline">+ Line</button></div>
   <label>SRT file import</label><input type="file" id="srtin" accept=".srt">
  </div>
- <div class="card"><h2>🚀 Motion Templates (36 — hook jaise attract karne wale)</h2>
+ <div class="card"><h2>🚀 Motion Templates (60 — hook jaise attract karne wale)</h2>
   <div class="row"><label><input type="checkbox" id="tplhook" checked> Template ka hook text bhi lagao (agar hook khali ho)</label><button id="tplrand">🎲 Random template</button></div>
   <div class="tpl" id="tpl2"></div><small>Har template me apna font, effect, rang, background, camera motion, transition, hook, sound, intro/ending aur motion graphics hote hain. Upar wala "Template ke saath background..." tick band karenge to sirf caption/motion lagega.</small>
  </div>
@@ -218,6 +250,12 @@ footer{text-align:center;padding:14px;color:var(--mut);font-size:13px}footer b{f
   <label>Video ke shuru me ye hook dikhao (khali = band)</label><input type="text" id="hook">
   <label>Post ka caption aur hashtags</label><textarea id="post" rows="5"></textarea>
   <button id="copy" style="width:100%">📋 Caption copy karo</button>
+ </div>
+ <div class="card" data-tab="motion"><h2>📷 Realistic Cinema mode (asli camera jaisa feel)</h2>
+  <label><input type="checkbox" id="real"> 📷 Realistic mode chalu (handheld camera, asli film grain, bloom, light flicker, haze, lens vignette, anamorphic streak)</label>
+  <label>Realistic power <span id="realpv">60</span>%</label><input type="range" id="realpow" min="10" max="100" value="60">
+  <div class="row"><button class="main" id="realpre">🎥 Realistic preset lagao</button></div>
+  <small>Ye background scene, video aur caption sab par asli camera jaisa halka hilna, dhool, roshni ki chamak aur film ka dana laata hai. Lite mode me bloom band rehta hai.</small>
  </div>
  <div class="card" data-tab="motion"><h2>🎥 Motion Studio (viral editors wale effects)</h2>
   <label><input type="checkbox" id="mon" checked> Motion chalu (master switch)</label>
@@ -812,7 +850,7 @@ $('tsI').onclick=()=>{$('sfx').checked=true;music('intro')};$('tsO').onclick=()=
 let seg=null;
 function frame(){x.imageSmoothingQuality='high';const now=performance.now(),t=media?media.currentTime:(now/1000)%1000;
  if(seg){const e=seg.paused?seg.at:(now-seg.t0)/1000;if(seg.kind==='intro')intro(Math.min(e,INTRO));else outro(Math.min(e,OUTRO));if(e>=(seg.kind==='intro'?INTRO:OUTRO)){const d=seg.done;seg=null;d&&d()}}
- else{bassTick();x.save();camApply(t);background(now/1000);overlays(now/1000);mgDraw(t,'b');x.restore();applyLook();transFx(t);if($('mcapcam').checked){x.save();camApply(t);caption(t);x.restore()}else caption(t);mgDraw(t,'f');hookDraw(now);if(media&&!media.paused&&t<.4&&!hookFired&&$('hook').value.trim()){hookFired=true;try{hookSound()}catch(e){}}if(media&&t>1.2)hookFired=false;if(!media&&!hookPrev){x.textAlign='center';x.fillStyle='#f2c14e';x.font=`700 ${cv.width*.08}px ${ff('Cinzel Decorative')}`;x.fillText($('name').value,cv.width/2,cv.height/2)}}
+ else{bassTick();x.save();camApply(t);background(now/1000);overlays(now/1000);mgDraw(t,'b');x.restore();applyLook();realFx(t);transFx(t);if($('mcapcam').checked){x.save();camApply(t);caption(t);x.restore()}else caption(t);mgDraw(t,'f');hookDraw(now);if(media&&!media.paused&&t<.4&&!hookFired&&$('hook').value.trim()){hookFired=true;try{hookSound()}catch(e){}}if(media&&t>1.2)hookFired=false;if(!media&&!hookPrev){x.textAlign='center';x.fillStyle='#f2c14e';x.font=`700 ${cv.width*.08}px ${ff('Cinzel Decorative')}`;x.fillText($('name').value,cv.width/2,cv.height/2)}}
  if(media&&!$('seek').matches(':active'))$('seek').value=t/dur()*1000||0}
 
 /* ===== cinematic hook trailer ===== */
@@ -918,7 +956,7 @@ let AN=null,bass=0,bassS=0,beatEnv=0,LA=1;
 function bassTick(){if(!AN||!media||media.paused){bass*=.8;beatEnv*=.85;return}const d=bassTick.buf||(bassTick.buf=new Uint8Array(AN.frequencyBinCount));AN.getByteFrequencyData(d);let q=0;for(let i=1;i<9;i++)q+=d[i];const v=q/8/255;bassS+=(v-bassS)*.04;bass=Math.max(0,v-bassS*.85)*2.4;beatEnv=Math.max(beatEnv*.88,Math.min(1,bass))}
 function evInfo(t){let st=0,idx=-1;for(let i=0;i<lines.length;i++){if(lines[i].s<=t&&(idx<0||lines[i].s>=st)){st=lines[i].s;idx=i}}return{age:t-st,idx}}
 const VM=['kb','beatzoom','whip','spin','bass','shake','kb','beatzoom'];
-function camApply(t){if(!$('mon').checked)return;let m=$('mcam').value;if(m==='none')return;const W=cv.width,H=cv.height,P=+$('mpow').value/100,{age,idx}=evInfo(t),dir=idx%2?-1:1;if(m==='viral')m=VM[Math.max(0,idx)%VM.length];let s=1,tx=0,ty=0,r=0;
+function camApply(t){if(!$('mon').checked)return;let m=$('mcam').value;const RL=$('real').checked;if(m==='none'&&!RL)return;const W=cv.width,H=cv.height,P=+$('mpow').value/100,{age,idx}=evInfo(t),dir=idx%2?-1:1;if(m==='viral')m=VM[Math.max(0,idx)%VM.length];let s=1,tx=0,ty=0,r=0;
  if(m==='kb'){const L=lines[idx],p=L?clamp(age/Math.max(.5,L.e-L.s)):clamp(t/20);s=idx%2?1+.1*P*(1-p):1+.1*P*p;s+=.02}
  else if(m==='drift'){tx=Math.sin(t*.5)*W*.015*P;ty=Math.cos(t*.37)*H*.012*P;s=1.06}
  else if(m==='sway'){r=Math.sin(t*.6)*.025*P;s=1.08}
@@ -930,6 +968,7 @@ function camApply(t){if(!$('mon').checked)return;let m=$('mcam').value;if(m==='n
  else if(m==='spin'){const k=1-ease(age/.5);r=dir*k*.14*P;s=1.03+.12*P*k}
  else if(m==='vertigo'){s=1.07+.07*P*Math.sin(t*.9)}
  else if(m==='jump'){const q=Math.floor(t*2.5),on=(t*2.5)%1<.1;if(on){tx=(rnd(q)-.5)*W*.05*P;ty=(rnd(q+3)-.5)*H*.05*P;s=1.05+rnd(q+5)*.1*P}}
+ if(RL){const q=+$('realpow').value/100;tx+=(Math.sin(t*1.3)*.6+Math.sin(t*2.9+1)*.4)*W*.004*q;ty+=(Math.sin(t*1.7+2)*.6+Math.sin(t*3.3)*.4)*H*.004*q;r+=Math.sin(t*.9+3)*.003*q;s*=1+.012*q*(1.2+Math.sin(t*.6))}
  const mg=Math.abs(tx)/W*2+Math.abs(ty)/H*2+Math.abs(r)*.7+.004;s=Math.max(s,1+mg);x.translate(W/2+tx,H/2+ty);x.rotate(r);x.scale(s,s);x.translate(-W/2,-H/2)}
 function rgbSplit(d){const W=cv.width,H=cv.height;if(!rgbSplit.a||rgbSplit.a.width!==W||rgbSplit.a.height!==H){rgbSplit.a=document.createElement('canvas');rgbSplit.b=document.createElement('canvas');rgbSplit.a.width=rgbSplit.b.width=W;rgbSplit.a.height=rgbSplit.b.height=H}for(const[c0,col]of[[rgbSplit.a,'#ff0000'],[rgbSplit.b,'#00ffff']]){const c=c0.getContext('2d');c.globalCompositeOperation='source-over';c.drawImage(cv,0,0);c.globalCompositeOperation='multiply';c.fillStyle=col;c.fillRect(0,0,W,H)}x.save();x.fillStyle='#000';x.fillRect(0,0,W,H);x.globalCompositeOperation='lighter';x.drawImage(rgbSplit.a,-d,0);x.drawImage(rgbSplit.b,d,0);x.restore()}
 function transFx(t){if(!$('mon').checked)return;let m=$('mtrans').value;if(m==='none')return;const{age,idx}=evInfo(t),D=.32;if(age<0||age>D||(idx<0&&t>.6))return;const k=1-age/D,P=+$('mpow').value/100,W=cv.width,H=cv.height;if(m==='mix')m=['flash','glitch','rgb','zoomblur','whip','dip'][Math.max(0,idx)%6];
@@ -1052,7 +1091,7 @@ const TPL=[
  T('Spin and Drop','Black Ops One','drop','#ffffff','#7fe3ff','#3d6bff',7.5,70,0,'prism',[],'glitch','glitch',{mcam:'spin',mtrans:'rgb',mcin:'drop'}),
  T('Scatter Magic','Dancing Script','scatter','#ffffff','#ffd1ff','#b46bff',9,72,0,'shooting',['shootstar','spark'],'cosmos','cosmos',{mcam:'drift',mtrans:'zoomblur',mcin:'zoomin'})
 ];
-function applyTpl(T){pick(T.font);$('fx').value=T.fx;$('c1').value=T.c1;$('c2').value=T.c2;$('c3').value=T.c3;$('fsize').value=T.sz;$('pos').value=T.pos;$('box').checked=!!T.box;if(T.ex)for(const k in T.ex)$(k).value=T.ex[k];
+function applyTpl(T){T=noBox(T);pick(T.font);$('fx').value=T.fx;$('c1').value=T.c1;$('c2').value=T.c2;$('c3').value=T.c3;$('fsize').value=T.sz;$('pos').value=T.pos;$('box').checked=!!T.box;if(T.ex)for(const k in T.ex)$(k).value=T.ex[k];
  if($('tbg').checked){$('scene').value=T.scene;document.querySelectorAll('#overlays input').forEach(e=>e.checked=T.ov.includes(e.value));$('itheme').value=T.it;$('otheme').value=T.ot}keep();ensureThemeFonts();say('🎨 '+T.n+' template lag gaya.')}
 for(const T of TPL){const b=document.createElement('button'),g=SBG[T.scene]||SBG.off,glowy=['glow','glowrain','gold','fire','rainbow'].includes(T.fx),sh=glowy?`0 0 6px ${T.c3},0 0 14px ${T.c3}`:`0 2px 0 #000,0 0 3px #000`;b.style.background=`linear-gradient(160deg,${g[0]},${g[1]})`;b.innerHTML=`<span class="pv" style="font-family:'${T.font}';color:${T.c1};text-shadow:${sh}">शब्द <span style="color:${T.c2}">Words</span></span><span class="nm">${T.n}</span>`;b.onclick=()=>applyTpl(T);$('tpl').append(b)}
 
@@ -1093,7 +1132,7 @@ const MX=(mcam,mtrans,mcin,mcw,look,hstyle,hsfx,kmstyle,mcout)=>({mcam,mtrans,mc
 const MTPL=[
 MTF('Trailer Hook King','Anton','cinema','#ffffff','#ffcf4a','#ff3b1d',8.5,68,0,'city',['vig','bars','lightleak'],['rays','corners','progress'],'m_shutter','m_shutter',MX('viral','flash','zoomin','bass','tealorange','trailer','trailer','full','zoomout'),'Ye video aapki soch badal degi'),
 MTF('Hormozi Bold Hook','Montserrat','hormozi','#ffffff','#ffe600','#00e676',9,62,0,'off',[],['progress','badge'],'minimal','minimal',MX('beatzoom','none','pop','hop','contrast','slam','trailer','badge'),'Ruko! Ye 10 second zaroor suno'),
-MTF('CapCut Pop Box','Poppins','pill','#ffffff','#ff4d8d','#7c4dff',8,70,1,'mesh',['confetti'],['blobs','follow','sticker'],'m_neon','n_ribbon',MX('pulse','zoomblur','bounce','hop','none','neon','whoosh','burst')),
+MTF('CapCut Pop Bounce','Poppins','pill','#ffffff','#ff4d8d','#7c4dff',8,70,1,'mesh',['confetti'],['blobs','follow','sticker'],'m_neon','n_ribbon',MX('pulse','zoomblur','bounce','hop','none','neon','whoosh','burst')),
 MTF('Neon Night Drive','Orbitron','neonflick','#ffffff','#33f3ff','#ff2bd6',7,60,0,'neonrain',['vig'],['grid','frame','wavebar'],'neon','neon',MX('sway','rgb','slideleft','wave','neon','neon','riser'),'Raat ki ye awaaz sirf tumhare liye'),
 MTF('Poetry Ink Diary','Kalam','fade','#fff4dc','#ffcf8a','#ff8c42',8,70,0,'candle',['grain','vig','dust'],['film','lower'],'diary','diary',MX('kb','dip','slideup','float','vintage','ink','heart','emoji'),'Ek shayari, dil ke naam'),
 MTF('Glass Aesthetic','Raleway','glass','#ffffff','#cfe8ff','#9ad0ff',8,70,0,'aurora',['bokeh2'],['blobs','sweep','corners'],'n_aurora','n_aurora',MX('drift','dip','zoomin','breathe','pastel','lens','glass','color')),
@@ -1126,19 +1165,77 @@ MTF('Wedding Royal','Parisienne','shine','#fff8e6','#f6d27a','#d4a017',9,72,0,'l
 MTF('Sufi Mehfil','Amita','glow','#fff3d6','#ffc766','#ff8f3d',8.5,70,0,'diya',['fireflies','vig'],['rays','ringpulse'],'diary','lantern',MX('sway','dip','slideup','breathe','vintage','smoke','heart','emoji'),'Ishq ki mehfil, sufi ka rang'),
 MTF('Kids Fun','Luckiest Guy','bounce','#ffffff','#ffe600','#ff4db8',8.5,68,0,'clouds',['confetti'],['shapes','sticker','likes'],'comic','comic',MX('jump','whip','bounce','hop','none','slam','whoosh','burst')),
 MTF('Moody Noir Poetry','Playfair Display','fade','#f2f2f2','#bdbdbd','#ffffff',8,72,0,'mist',['grain','vig','dust'],['film','lower'],'vintage','vintage',MX('kb','dip','slideup','float','noir','ink','heart','color'),'Khamoshi bhi kuch kehti hai'),
-MTF('Ocean Calm','Lora','wave','#ffffff','#a6f0ff','#3fc1ff',8,70,0,'ocean',['bokeh2'],['blobs','progress'],'aurora','aurora',MX('sway','dip','slideup','wave','cool','lens','glass','emoji'))
+MTF('Ocean Calm','Lora','wave','#ffffff','#a6f0ff','#3fc1ff',8,70,0,'ocean',['bokeh2'],['blobs','progress'],'aurora','aurora',MX('sway','dip','slideup','wave','cool','lens','glass','emoji')),
+MTF('Viral Shorts Red','Anton','hormozi','#ffffff','#ff2d2d','#ffe600',9.5,64,0,'off',['vig'],['progress','badge','follow'],'m_kinetic','n_ribbon',MX('beatzoom','flash','pop','hop','contrast','slam','trailer','badge'),'Ye cheez 99% log nahi jaante'),
+MTF('Golden Hour Reel','Playfair Display','shine','#fff1c9','#ffd27a','#ff9a3d',8.5,72,0,'sunset',['lightleak','dust'],['sweep','lower','progress'],'m_light','m_light',MX('kb','dip','slideup','float','golden','lens','glass','emoji'),'Is shaam ki ek baat suno'),
+MTF('Thunder Impact','Bebas Neue','stomp','#ffffff','#ffe14d','#3d7bff',10,64,0,'storm',['flash','rain'],['rays','frame','progress'],'storm','storm',MX('shake','flash','drop','bass','contrast','slam','trailer','burst'),'Dhamaka hone wala hai'),
+MTF('Soft Pink Dream','Sacramento','blurin','#ffffff','#ffb3d1','#ff6fa8',10,70,0,'sakura',['petals','bokeh2'],['blobs','sweep','likes'],'love','sakura',MX('drift','dip','zoomin','float','pastel','smoke','heart','emoji')),
+MTF('Cyberpunk Rain','Rubik Glitch','glitch','#ffffff','#00f0ff','#ff2bd6',8,66,0,'neonrain',['rgbglitch','rain'],['grid','corners','wavebar'],'m_cyber','m_cyber',MX('shake','rgb','drop','wobble','neon','glitch','riser','color'),'Future ki awaaz suno'),
+MTF('Bollywood Filmy','Rozha One','gold','#fff6d6','#ffd23f','#ff8a00',8.5,70,0,'fireworks',['vig','spark','filmburn'],['rays','corners','sticker'],'gold','gold',MX('kb','flash','zoomin','rich','golden','gold','trailer','full'),'Picture abhi baaki hai mere dost'),
+MTF('Diwali Diya','Rozha One','glow','#fff3d0','#ffcf4a','#ff8a00',8.5,70,0,'diya',['fireflies','spark'],['rays','ringpulse','sticker'],'lantern','lantern',MX('sway','dip','slideup','breathe','golden','gold','glass','emoji'),'Roshni ka tyohaar, dil ka tyohaar'),
+MTF('Ghazal Night','Amita','fade','#fff4dc','#ffd9a0','#ffb347',9,70,0,'candle',['dust','vig'],['film','lower'],'diary','diary',MX('kb','dip','slideup','float','vintage','ink','heart','emoji'),'Ek ghazal, ek raat, ek yaad'),
+MTF('Breakup Mono','Caveat','type','#f5f5f5','#bdbdbd','#ffffff',9.5,70,0,'mist',['grain','vig','drops'],['film','progress'],'vintage','rain',MX('kb','dip','slideup','float','noir','ink','heart','color'),'Jo chhod gaya, usse kehna hai...'),
+MTF('Hustle Grind','Bebas Neue','zoom','#ffffff','#00e676','#00b248',10.5,64,0,'city',['vig','speedlines'],['progress','ticker','badge'],'m_kinetic','n_3d',MX('beatzoom','whip','slideup','bass','contrast','slam','trailer','full'),'Raat bhar jaagne wale ke liye'),
+MTF('Road Trip Vlog','Pacifico','bounce','#ffffff','#ffe14d','#ff7a45',8,70,0,'hills',['lightleak'],['sweep','follow','sticker'],'m_social','m_light',MX('sway','whip','slideleft','wave','golden','lens','whoosh','emoji'),'Safar hi manzil hai'),
+MTF('Birthday Party','Fredoka','bounce','#ffffff','#ffe600','#ff4db8',9,66,0,'fireworks',['confetti','spark'],['shapes','sticker','likes'],'fireworks','fireworks',MX('jump','whip','bounce','hop','none','slam','whoosh','burst'),'Happy Birthday! Party shuru'),
+MTF('Gaming Glitch','Press Start 2P','glitch','#ffffff','#39ff14','#ff0066',5.5,62,0,'matrix',['rgbglitch','crt'],['frame','corners','timer','badge'],'m_cyber','glitch',MX('shake','glitch','drop','hop','neon','glitch','trailer','badge'),'Level up! Naya round'),
+MTF('Fire Rap','Bungee','fire','#ffffff','#ffb300','#ff3d00',8,66,0,'fire',['embersov','vig'],['rays','wavebar','sticker'],'fire','fire',MX('bass','flash','pop','bass','contrast','fire','trailer','burst'),'Aag laga di lafzon ne'),
+MTF('Luxury Black Gold','Cinzel Decorative','gold','#ffffff','#e8c55a','#b8860b',7.5,72,0,'bokeh',['vig','spark'],['corners','sweep','progress'],'royal','royal',MX('kb','dip','zoomin','float','golden','gold','glass','color'),'Shabdon ki shaahi daulat'),
+MTF('Snowfall Winter','Dancing Script','fade','#ffffff','#bfe6ff','#8cc8ff',9.5,70,0,'snow',['snow','dust'],['blobs','sweep'],'aurora','aurora',MX('drift','dip','slideup','float','cool','smoke','glass','emoji'),'Sardi ki raat, garam chai, purani baatein'),
+MTF('Mountain Calm','Lora','fade','#ffffff','#d6f5e0','#7fd8a5',8.5,72,0,'hills',['dust','lightleak'],['blobs','progress'],'n_paper','aurora',MX('kb','dip','slideup','breathe','matte','lens','glass','emoji'),'Pahaadon se aati ek shaant awaaz'),
+MTF('Night City Lights','Montserrat','neonflick','#ffffff','#ffd24d','#ff4d8d',8,66,0,'city',['bokeh2','vig'],['frame','sweep','lower'],'m_neon','neon',MX('sway','rgb','slideleft','wave','tealorange','neon','riser','full'),'Shehar so gaya, ehsaas jaag gaye'),
+MTF('Magic Fantasy','Cinzel','shine','#ffffff','#c9a7ff','#7a5cff',7.5,70,0,'galaxy',['fireflies','shootstar'],['rays','ringpulse','sticker'],'cosmos','cosmos',MX('vertigo','zoomblur','zoomin','float','cool','lens','glass','full'),'Jaadu shuru hota hai ab'),
+MTF('Horror Whisper','Creepster','shake','#e8e8e8','#ff3030','#8a0000',9,66,0,'mist',['vig','grain','flash'],['corners','film','badge'],'storm','storm',MX('shake','glitch','zoomin','wobble','noir','glitch','riser','color'),'Akele ho? To ye mat sunna...'),
+MTF('Motivational Zoom','Oswald','zoom','#ffffff','#ffcf00','#ff7a00',9.5,66,0,'sunrise',['vig','lightleak'],['rays','progress','lower'],'n_3d','n_3d',MX('beatzoom','flash','slideup','bass','contrast','trailer','trailer','full'),'Aaj nahi to kab, hum nahi to kaun'),
+MTF('Romantic Rain','Dancing Script','glowrain','#ffffff','#ffb3d1','#ff5c9a',9.5,70,0,'rainwin',['drops','hearts'],['blobs','likes','sweep'],'love','rain',MX('kb','dip','slideup','float','pastel','smoke','heart','emoji'),'Barish, tum aur ek adhoora geet'),
+MTF('Retro VHS Tape','Special Elite','retro','#ffffff','#ffe14d','#ff3d7f',7.5,68,0,'glitchtv',['vhs','crt'],['badge','timer','progress'],'vintage','glitch',MX('jump','glitch','drop','swing','vintage','type','glass','color'),'Purani tape, purani yaadein'),
+MTF('Insta Story Clean','Poppins','underline','#ffffff','#ffd23f','#ff4d8d',8,68,0,'mesh',['dust'],['follow','progress','sticker'],'m_social','n_ribbon',MX('pulse','zoomblur','pop','float','none','neon','whoosh','full'),'Story ko end tak dekhna')
 ];
 let tplHookTxt='';
 function setv(id,v){const e=$(id);if(!e)return;if(e.type==='checkbox')e.checked=!!v;else e.value=v}
-function applyTpl2(T){pick(T.font);$('fx').value=T.fx;$('c1').value=T.c1;$('c2').value=T.c2;$('c3').value=T.c3;$('fsize').value=T.sz;$('pos').value=T.pos;$('box').checked=!!T.box;
+function applyTpl2(T){T=noBox(T);pick(T.font);$('fx').value=T.fx;$('c1').value=T.c1;$('c2').value=T.c2;$('c3').value=T.c3;$('fsize').value=T.sz;$('pos').value=T.pos;$('box').checked=!!T.box;
  for(const k in T.ex)if(k!=='hstyle')setv(k,T.ex[k]);
  pickHook(T.ex.hstyle);
  if($('tbg').checked){$('scene').value=T.scene;document.querySelectorAll('#overlays input').forEach(e=>e.checked=T.ov.includes(e.value));$('itheme').value=T.it;$('otheme').value=T.ot;document.querySelectorAll('#mgb input,#mgf input').forEach(e=>e.checked=T.mg.includes(e.id.slice(3)))}
  if($('tplhook').checked&&T.hook){const h=$('hook');if(!h.value.trim()||h.value===tplHookTxt){h.value=T.hook;tplHookTxt=T.hook}}
  else if($('tplhook').checked&&!T.hook){const h=$('hook');if(h.value===tplHookTxt&&tplHookTxt){h.value='';tplHookTxt=''}}
- keep();ensureThemeFonts();say('🚀 '+T.n+' motion template lag gaya.')}
+ $('real').checked=!NOREAL.includes(T.n);keep();ensureThemeFonts();say('🚀 '+T.n+' motion template lag gaya.')}
 for(const T of MTPL){const b=document.createElement('button'),g=SBG[T.scene]||SBG.off||['#111','#333'],glowy=['glow','glowrain','gold','fire','rainbow','neonflick','shine'].includes(T.fx),sh=glowy?`0 0 6px ${T.c3},0 0 14px ${T.c3}`:`0 2px 0 #000,0 0 3px #000`;b.className='mt';b.style.background=`linear-gradient(160deg,${g[0]},${g[1]})`;b.innerHTML=`<span class="pv" style="font-family:'${T.font}';color:${T.c1};text-shadow:${sh}">शब्द <span style="color:${T.c2}">Words</span></span><span class="nm">${T.n}</span><span class="tg">${T.mg.length?'🎬 '+T.mg.length+' motion graphics':''}</span>`;b.onclick=()=>applyTpl2(T);$('tpl2').append(b)}
 $('tplrand').onclick=()=>applyTpl2(MTPL[Math.floor(Math.random()*MTPL.length)]);
+
+/* ===== REALISTIC MODE + AUTO VIRAL (v14) ===== */
+const BOXFX={pill:'elastic',boxhl:'hormozi',glass:'shine'};
+function noBox(T){if(!$('nobox').checked)return T;const e=T.ex&&T.ex.kmstyle==='badge'?{...T.ex,kmstyle:'burst'}:T.ex;return{...T,box:0,fx:BOXFX[T.fx]||T.fx,ex:e}}
+const NOREAL=['Cyber HUD','Matrix Hacker','Retro Arcade','Comic Burst','Kids Fun','Pastel Cute','CapCut Pop Bounce','Gaming Glitch','Birthday Party'];
+let RL_g=null,RL_s=null;
+function realFx(t){if(!$('real').checked||!$('mon').checked)return;const W=cv.width,H=cv.height,u=Math.min(W,H),q=+$('realpow').value/100,lite=$('lite').checked;x.save();x.textBaseline='alphabetic';
+ /* bloom */
+ if(!lite){const sw=Math.max(64,W>>3),sh=Math.max(64,H>>3);if(!RL_s||RL_s.width!==sw||RL_s.height!==sh){RL_s=document.createElement('canvas');RL_s.width=sw;RL_s.height=sh}const c=RL_s.getContext('2d');c.filter='blur(3px) brightness(1.15) contrast(1.5)';c.drawImage(cv,0,0,sw,sh);c.filter='none';x.globalCompositeOperation='screen';x.globalAlpha=.34*q;x.imageSmoothingEnabled=true;x.drawImage(RL_s,0,0,W,H);x.globalAlpha=1}
+ /* haze */
+ x.globalCompositeOperation='screen';for(let i=0;i<2;i++){const cx=W*(.5+.4*Math.sin(t*.07+i*3)),cy=H*(.55+.25*Math.cos(t*.05+i*2)),g=x.createRadialGradient(cx,cy,0,cx,cy,u*.9);g.addColorStop(0,`rgba(255,235,210,${.09*q})`);g.addColorStop(1,'rgba(255,235,210,0)');x.fillStyle=g;x.fillRect(0,0,W,H)}
+ /* flicker */
+ const fl=.03*q*(Math.sin(t*37)*.5+Math.sin(t*11.3)*.5)+(rnd(Math.floor(t*24))>.93?.03*q:0);x.globalCompositeOperation=fl>0?'screen':'multiply';x.fillStyle=fl>0?`rgba(255,240,220,${fl})`:`rgba(0,0,0,${-fl})`;x.fillRect(0,0,W,H);
+ /* anamorphic streak on line start */
+ if(typeof evInfo==='function'){const e=evInfo(t);if(e.idx>=0&&e.age<.5){const k=1-e.age/.5,y=H*(.35+.3*rnd(e.idx+4)),g=x.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(120,180,255,0)');g.addColorStop(.5,`rgba(150,200,255,${.45*k*q})`);g.addColorStop(1,'rgba(120,180,255,0)');x.globalCompositeOperation='screen';x.fillStyle=g;x.fillRect(0,y-u*.004,W,u*.008)}}
+ /* grain */
+ if(!RL_g){RL_g=[];for(let n=0;n<4;n++){const c=document.createElement('canvas');c.width=c.height=256;const cc=c.getContext('2d'),d=cc.createImageData(256,256);for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}cc.putImageData(d,0,0);RL_g.push(c)}}
+ const gt=RL_g[Math.floor(t*18)%4],ox=Math.floor(rnd(Math.floor(t*18))*256),oy=Math.floor(rnd(Math.floor(t*18)+5)*256);x.globalCompositeOperation='overlay';x.globalAlpha=.16*q;x.fillStyle=x.createPattern(gt,'repeat');x.translate(-ox,-oy);x.fillRect(ox,oy,W,H);x.translate(ox,oy);x.globalAlpha=1;
+ /* lens vignette */
+ x.globalCompositeOperation='multiply';const v=x.createRadialGradient(W/2,H/2,u*.35,W/2,H/2,Math.hypot(W,H)*.58);v.addColorStop(0,'rgba(255,255,255,1)');v.addColorStop(1,`rgba(${Math.round(255-150*q)},${Math.round(255-150*q)},${Math.round(255-140*q)},1)`);x.fillStyle=v;x.fillRect(0,0,W,H);
+ x.restore()}
+$('realpow').oninput=()=>{$('realpv').textContent=$('realpow').value;keep()};$('real').onchange=()=>keep();
+$('realpre').onclick=()=>{$('mon').checked=true;$('real').checked=true;$('realpow').value=65;$('realpv').textContent=65;if($('mcam').value==='none')$('mcam').value='drift';document.querySelectorAll('#overlays input').forEach(e=>{if(['dust','vig'].includes(e.value))e.checked=true});$('look').value='matte';keep();say('🎥 Realistic preset lag gaya.')};
+/* auto viral edit */
+const MOODT={rain:['Rain Heartbreak','Romantic Rain'],rainwin:['Romantic Rain','Rain Heartbreak'],love:['Love Story','Romantic Rain','Soft Pink Dream'],galaxy:['Space Odyssey','Magic Fantasy'],aurora:['Dreamy Aurora','Glass Aesthetic'],sakura:['Anime Sakura','Soft Pink Dream'],fire:['Festival Fire','Fire Rap'],lava:['Fire Rap','Festival Fire'],embers:['Fire Rap'],sunset:['Sunset Vlog','Golden Hour Reel'],sunrise:['Motivation Power','Golden Hour Reel'],sea:['Ocean Calm'],ocean:['Ocean Calm'],moon:['Ghazal Night','Moody Noir Poetry','Poetry Ink Diary'],city:['Night City Lights','Neon Night Drive','Street Graffiti'],diya:['Diwali Diya','Sufi Mehfil'],lantern:['Diwali Diya','Wedding Royal'],storm:['Electric Storm','Dark Thriller'],snow:['Snowfall Winter'],hills:['Mountain Calm','Road Trip Vlog'],forest:['Mountain Calm'],wind:['Mountain Calm','Poetry Ink Diary'],fireworks:['Festival Fire','Birthday Party'],candle:['Ghazal Night','Poetry Ink Diary']};
+const VIRALT=['Trailer Hook King','Hormozi Bold Hook','Music Beat Drop','Insta Reel Social','Motivation Power','Viral Shorts Red','Gold Luxury','Poetry Ink Diary'];
+let avLast='';
+function avText(){try{return lines.map(l=>(l.w||[]).map(w=>w.t||w.w||'').join(' ')).join(' ')}catch(e){return''}}
+function autoViral(manual){const txt=avText();if(!txt.trim()&&!manual)return;let sc={};try{sc=score(txt)}catch(e){}const top=Object.entries(sc).sort((a,b)=>b[1]-a[1]);let cand=[];for(const[k]of top.slice(0,3))cand.push(...(MOODT[k]||[]));if(!cand.length||manual&&Math.random()<.35)cand=VIRALT.slice();let h=0;for(const ch of txt)h=(h*31+ch.charCodeAt(0))>>>0;let pool=cand.map(n=>MTPL.find(t=>t.n===n)).filter(Boolean);if(!pool.length)pool=MTPL;let T=pool[(manual?Math.floor(Math.random()*pool.length):h%pool.length)];if(T.n===avLast&&pool.length>1)T=pool[(pool.indexOf(T)+1)%pool.length];avLast=T.n;
+ $('tbg').checked=true;$('mon').checked=true;$('kmon').checked=true;applyTpl2(T);
+ if(!$('hook').value.trim()||$('hook').value===tplHookTxt){const f=(lines[0]&&(lines[0].w||[]).map(w=>w.t||'').join(' ').slice(0,42))||$('title').value||'';if(!T.hook&&f){$('hook').value='Ruko... "'+f+'" sunkar dekho';tplHookTxt=$('hook').value}}
+ if(!NOREAL.includes(T.n)){$('real').checked=true;$('realpow').value=60;$('realpv').textContent=60}keep();$('avinfo').textContent='✅ Lagaya gaya: '+T.n+' (aap 🎲 ya dusra template dabake badal sakte hain).';say('⚡ Auto Viral Edit: '+T.n)}
+$('avedit').onclick=()=>autoViral(true);
+{const _g=$('gen').onclick;$('gen').onclick=async function(){const had=busy;await _g.call(this);if(!had&&$('avauto').checked&&typeof lines!=='undefined'&&lines.length&&!exporting){try{autoViral(false)}catch(e){console.error(e)}}}}
 /* file box */
 (function(){const d=$('drop'),f=$('file');['dragenter','dragover'].forEach(e=>d.addEventListener(e,()=>d.classList.add('over')));['dragleave','drop'].forEach(e=>d.addEventListener(e,()=>d.classList.remove('over')));f.addEventListener('change',()=>{const a=f.files[0];if(!a)return;d.classList.add('has');$('dropT').textContent='✅ '+a.name;$('dropS').textContent=(a.size/1048576).toFixed(1)+' MB • doosri file ke liye dobara dabayein'})})();
 /* remember settings */
@@ -1159,9 +1256,9 @@ $('size').onchange=()=>applySize(false);$('plow').onchange=()=>applySize(false);
  for(const[k,v]of T){const b=document.createElement('button');b.dataset.t=k;b.textContent=v;b.onclick=()=>{show(k);if(innerWidth<850)nav.scrollIntoView({behavior:'smooth',block:'start'})};nav.append(b)}
  if(!T.some(q=>q[0]===cur))cur='file';show(cur);window.gotoTab=show}
 $('itheme').value='n_aurora';$('otheme').value='n_aurora';
-const KEEP=['mcw','wgap','lgap','mcam','mpow','mbpm','mtrans','mcin','mcout','look','lookpow','hstyle','hfont','hc1','hc2','hsize','hdur','hdim','hpos','hsfx','kmstyle','kmpow','kmsize','eq','fps','amode','boost','ifont','ofont','isfx','osfx','gcol','gsize','rcol','rden','rspd','itheme','otheme','scene','mix','font','hint','name','pre','tag','end','endsub','fx','fsize','pos','power','c1','c2','c3','src','out','size'];
+const KEEP=['realpow','mcw','wgap','lgap','mcam','mpow','mbpm','mtrans','mcin','mcout','look','lookpow','hstyle','hfont','hc1','hc2','hsize','hdur','hdim','hpos','hsfx','kmstyle','kmpow','kmsize','eq','fps','amode','boost','ifont','ofont','isfx','osfx','gcol','gsize','rcol','rden','rspd','itheme','otheme','scene','mix','font','hint','name','pre','tag','end','endsub','fx','fsize','pos','power','c1','c2','c3','src','out','size'];
 try{const s=JSON.parse(localStorage.getItem('gl2')||'{}');KEEP.forEach(k=>{if(s[k]!=null)$(k).value=s[k]});applySize(false)}catch(e){}
-const KEEPB=['tplhook',...Object.keys(MGB).concat(Object.keys(MGF)).map(k=>'mg_'+k),'mon','mcapcam','hbars','hflash','hshake','hgrain','kmon','kmcol','kmemo','kmbur','kmzoom','kmsfx','plow'];try{const b=JSON.parse(localStorage.getItem('gl3')||'{}');KEEPB.forEach(k=>{if(b[k]!=null)$(k).checked=b[k]})}catch(e){}pickHook($('hstyle').value||'trailer');applySize(false);
+const KEEPB=['tplhook','real','nobox','avauto',...Object.keys(MGB).concat(Object.keys(MGF)).map(k=>'mg_'+k),'mon','mcapcam','hbars','hflash','hshake','hgrain','kmon','kmcol','kmemo','kmbur','kmzoom','kmsfx','plow'];try{const b=JSON.parse(localStorage.getItem('gl3')||'{}');KEEPB.forEach(k=>{if(b[k]!=null)$(k).checked=b[k]})}catch(e){}pickHook($('hstyle').value||'trailer');$('realpv').textContent=$('realpow').value;applySize(false);
 function keep(){try{localStorage.setItem('gl3',JSON.stringify(Object.fromEntries(KEEPB.map(k=>[k,$(k).checked]))))}catch(e){}try{localStorage.setItem('gl2',JSON.stringify(Object.fromEntries(KEEP.map(k=>[k,$(k).value]))))}catch(e){}}
 document.addEventListener('change',keep);loadFont($('font').value);mark();
 /* design gallery */
