@@ -87,3 +87,10 @@ NAYA (v15)
 - 11 naye unique intro/ending: VHS Rewind, Liquid Gold, Neon Sign, Origami, Radar HUD, Film Countdown, Confetti Party, Code Rain, Ink Calligraphy, Hologram, Stage Spotlight.
 - 25 naye fonts (Unbounded, Syne, Sora, Outfit, Space Grotesk, Gloock, Shrikhand, Lilita One... aur Hindi: Mukta, Hind, Eczar, Tiro) - offline bundled.
 - Motion templates 81 (21 naye, modern fonts ke saath) aur 6 naye motion graphics (orbit, stars, scan, lightning, circle equaliser, halftone dots).
+
+NAYA (v16)
+- Export saaf/clean: device slow ho to bhaari effects (bloom/grain/haze) export me apne aap halke ho jate hain taaki frames na chhute; realistic grain export me kam; 🔪 Sharpen option; export ke dauran screen sleep nahi hoti (wake lock).
+- Sequence option (Hook tab): "Intro -> Hook -> Video" ya "Hook -> Intro -> Video". Export me aur (tick karne par) preview Play me bhi.
+- 12 naye hook styles motion graphics ke saath: Countdown Burst, Laser Cut, Glass Shatter, Siren, Liquid Fill, Orbit Rings, Stamp Slam, Decode, Heartbeat Pulse, Kinetic Echo, Warp Speed, RGB Slice + 2 naye hook sounds (Laser Zap, Drum Roll).
+- 11 naye intro/ending: Particle Swarm, Shard Assembly, Stamp Slam, Stage Curtain, Water Fill, Marquee Wall, Terminal Boot, Lightning Storm, Pixel Resolve, Orbit Rings, Prism Dispersion.
+- Naye features: 🖼 Cover image PNG, 💾 Project save / 📂 open (settings + captions), keyboard shortcuts (Space = play/pause, Left/Right = 1 sec seek), button ripple + card animations.
