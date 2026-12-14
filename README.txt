@@ -79,3 +79,11 @@ NAYA (v14)
 - ⚡ Auto Viral Edit (canvas ke neeche): caption ke shabdon se mood samajh ke template, background, hook, camera motion, intro/ending aur realistic mode khud lagata hai. Caption banne ke baad khud bhi lagta hai (tick se band kar sakte hain).
 - 📷 Realistic Cinema mode (Motion tab): handheld camera, asli film grain, bloom, light flicker, haze, lens vignette, anamorphic streak. Power slider ke saath.
 - Poori website ka graphic design upgrade: gradient title, glass cards, glowing buttons, selected chips glow, naye tabs.
+
+NAYA (v15)
+- 🎬 Hook pehle: Hook tab me "Pehle hook poora chale, phir video shuru" (default ON). Hook ke dauran video/caption nahi dikhte; hook khatam hote hi video shuru. Export me bhi (intro -> hook -> video -> ending). Play dabane par hook skip bhi ho jata hai.
+- ☁ Meri Videos (Export tab): export ki hui video browser library me save hoti hai (play/download/delete). "PC folder chuno" se apna folder chun lo to video seedha wahin save hogi (Chrome/Edge laptop). Library sirf usi browser/device me rehti hai (koi server nahi).
+- 📖 Meri dictionary (Auto caption card): "galat=sahi" ya sirf sahi shabd likho; Whisper ko hint milta hai, AI spelling fix me use hota hai aur caption banne ke baad apne aap lagta hai. Whisper prompt me aapki poetry/title bhi jaati hai.
+- 11 naye unique intro/ending: VHS Rewind, Liquid Gold, Neon Sign, Origami, Radar HUD, Film Countdown, Confetti Party, Code Rain, Ink Calligraphy, Hologram, Stage Spotlight.
+- 25 naye fonts (Unbounded, Syne, Sora, Outfit, Space Grotesk, Gloock, Shrikhand, Lilita One... aur Hindi: Mukta, Hind, Eczar, Tiro) - offline bundled.
+- Motion templates 81 (21 naye, modern fonts ke saath) aur 6 naye motion graphics (orbit, stars, scan, lightning, circle equaliser, halftone dots).

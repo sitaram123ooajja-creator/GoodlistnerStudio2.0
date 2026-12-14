@@ -1838,3 +1838,78 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 ==== Added in v10 (bundled trending display fonts) ====
 Bangers, Righteous, Bungee, Monoton, Black Ops One, Archivo Black, Titan One, Russo One, Press Start 2P, Fredoka: SIL Open Font License 1.1 (text above) - see each project's authors on fonts.google.com.
 Luckiest Guy, Permanent Marker: Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
+
+==== Unbounded ====
+SIL Open Font License 1.1 (via @fontsource/unbounded)
+
+==== Syne ====
+SIL Open Font License 1.1 (via @fontsource/syne)
+
+==== Space Grotesk ====
+SIL Open Font License 1.1 (via @fontsource/space-grotesk)
+
+==== Outfit ====
+SIL Open Font License 1.1 (via @fontsource/outfit)
+
+==== Sora ====
+SIL Open Font License 1.1 (via @fontsource/sora)
+
+==== DM Serif Display ====
+SIL Open Font License 1.1 (via @fontsource/dm-serif-display)
+
+==== Bricolage Grotesque ====
+SIL Open Font License 1.1 (via @fontsource/bricolage-grotesque)
+
+==== Lilita One ====
+SIL Open Font License 1.1 (via @fontsource/lilita-one)
+
+==== Chewy ====
+SIL Open Font License 1.1 (via @fontsource/chewy)
+
+==== Rubik Mono One ====
+SIL Open Font License 1.1 (via @fontsource/rubik-mono-one)
+
+==== Yeseva One ====
+SIL Open Font License 1.1 (via @fontsource/yeseva-one)
+
+==== Gloock ====
+SIL Open Font License 1.1 (via @fontsource/gloock)
+
+==== Bowlby One ====
+SIL Open Font License 1.1 (via @fontsource/bowlby-one)
+
+==== Tilt Warp ====
+SIL Open Font License 1.1 (via @fontsource/tilt-warp)
+
+==== Shrikhand ====
+SIL Open Font License 1.1 (via @fontsource/shrikhand)
+
+==== Caprasimo ====
+SIL Open Font License 1.1 (via @fontsource/caprasimo)
+
+==== Passion One ====
+SIL Open Font License 1.1 (via @fontsource/passion-one)
+
+==== Anybody ====
+SIL Open Font License 1.1 (via @fontsource/anybody)
+
+==== Kalnia ====
+SIL Open Font License 1.1 (via @fontsource/kalnia)
+
+==== Playball ====
+SIL Open Font License 1.1 (via @fontsource/playball)
+
+==== Ultra ====
+SIL Open Font License 1.1 (via @fontsource/ultra)
+
+==== Mukta ====
+SIL Open Font License 1.1 (via @fontsource/mukta)
+
+==== Hind ====
+SIL Open Font License 1.1 (via @fontsource/hind)
+
+==== Tiro Devanagari Hindi ====
+SIL Open Font License 1.1 (via @fontsource/tiro-devanagari-hindi)
+
+==== Eczar ====
+SIL Open Font License 1.1 (via @fontsource/eczar)
