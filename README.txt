@@ -94,3 +94,12 @@ NAYA (v16)
 - 12 naye hook styles motion graphics ke saath: Countdown Burst, Laser Cut, Glass Shatter, Siren, Liquid Fill, Orbit Rings, Stamp Slam, Decode, Heartbeat Pulse, Kinetic Echo, Warp Speed, RGB Slice + 2 naye hook sounds (Laser Zap, Drum Roll).
 - 11 naye intro/ending: Particle Swarm, Shard Assembly, Stamp Slam, Stage Curtain, Water Fill, Marquee Wall, Terminal Boot, Lightning Storm, Pixel Resolve, Orbit Rings, Prism Dispersion.
 - Naye features: 🖼 Cover image PNG, 💾 Project save / 📂 open (settings + captions), keyboard shortcuts (Space = play/pause, Left/Right = 1 sec seek), button ripple + card animations.
+
+NAYA (v17)
+- 🔑 Premium Keyframes: 12 ready preset (Zoom Punch, Velocity, Shake Impact, Spin Reveal, Whip Zoom, Dolly, Heartbeat...), har keyframe me time/zoom/x/y/tilt + easing (Bounce, Elastic...). Apni keyframes bhi bana sakte hain. Caption bhi hil sakta hai.
+- ✨ Screen VFX (14): mirror, kaleido, split-4, pixel, wave, echo, hue, strobe, zoom-blur, RGB, glitch bars, duotone, bloom + Adjust (brightness/contrast/saturation/hue/temperature). Export me bhi lagte hain.
+- 🎬 13 naye motion graphics (light leak, confetti, sparkle, speed lines, cinema bars, VHS line, ripples, synth floor, bokeh, REC, Like/Comment/Share bar, @handle, swipe hint).
+- 🚀 36 naye CapCut-style templates (kul 117), category filter + search. Har template me keyframe + VFX + 5-6 motion graphics.
+- 🔄 Update system: naya version aate hi "Update karo" bar, "Update check" button, version label.
+- Dock (neeche ek-tap menu), naya tab "Keyframe & FX".
+- Optimization: slow device par apne aap Lite mode, debounced save, fast offline cache (sw gl-v17), lazy gallery rendering.
