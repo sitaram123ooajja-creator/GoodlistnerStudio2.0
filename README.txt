@@ -113,3 +113,8 @@ NAYA (v18) — Realistic Cinema
 - 🖼 Thumbnail maker: caption se 9:16 aur 16:9, 8 style, PNG/JPG, dono size ek saath.
 - 🎞 Intro/Ending: ek click me lagao ya hatao (Intro tab + video ke neeche).
 - Timeline (caption blocks, tap se seek), top bar (mood, speed, Export), naya dock, 3 naye keyframe preset.
+
+NAYA (v18.1) — Smooth / Optimization
+- Preview ab chhote size par render hota hai (4-5 guna halka) — template lagane par atakna band. Export hamesha poori quality (1080p / 4K) me hi banta hai.
+- "Preview speed" option (Tez / HD / Poora) stage ke neeche. Device slow ho to app khud Lite mode aur phir aur halka preview chalu kar leta hai.
+- Tare wale scene aur doosre bhaari hisse tez kiye.
