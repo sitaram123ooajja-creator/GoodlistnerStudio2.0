@@ -103,3 +103,13 @@ NAYA (v17)
 - 🔄 Update system: naya version aate hi "Update karo" bar, "Update check" button, version label.
 - Dock (neeche ek-tap menu), naya tab "Keyframe & FX".
 - Optimization: slow device par apne aap Lite mode, debounced save, fast offline cache (sw gl-v17), lazy gallery rendering.
+
+NAYA (v18) — Realistic Cinema
+- 🎥 Alag tab "Realistic": 30 realistic templates (mood ke hisaab se: Udaas, Ishq, Sukoon, Josh, Story/Mehfil). Cartoon/emoji nahi; real grade + 5-6 motion graphics + keyframe.
+- 🌌 12 naye real background scenes (dhalti shaam, kohre wale pahad, barish ki khidki bokeh, Milky Way, sunehri khet, chaand-samundar, raat ka shehar, mombatti, barf+lamp, jungle rays, alaav, savera).
+- 🎙 Poetry Sync: scene har line ke mood (judaai, ishq, tanhai, sukoon, maa, ibadat, josh, umeed...) ke hisaab se apne aap badalta hai. Auto Viral Edit bhi ab realistic template + Poetry Sync lagata hai.
+- ⚙ Naye Modes: Cinema, Poetry Sync, Mehfil, Reel.
+- 🎬 15 bilkul naye motion graphics: lens flare, khidki ki roshni, viewfinder, purani film, lens boondein, kohra, bokeh, clapperboard slate, signature, oscilloscope, player bar, quote, line counter, poetry title, edge glow.
+- 🖼 Thumbnail maker: caption se 9:16 aur 16:9, 8 style, PNG/JPG, dono size ek saath.
+- 🎞 Intro/Ending: ek click me lagao ya hatao (Intro tab + video ke neeche).
+- Timeline (caption blocks, tap se seek), top bar (mood, speed, Export), naya dock, 3 naye keyframe preset.
