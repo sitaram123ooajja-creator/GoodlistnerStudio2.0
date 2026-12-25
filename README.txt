@@ -118,3 +118,12 @@ NAYA (v18.1) — Smooth / Optimization
 - Preview ab chhote size par render hota hai (4-5 guna halka) — template lagane par atakna band. Export hamesha poori quality (1080p / 4K) me hi banta hai.
 - "Preview speed" option (Tez / HD / Poora) stage ke neeche. Device slow ho to app khud Lite mode aur phir aur halka preview chalu kar leta hai.
 - Tare wale scene aur doosre bhaari hisse tez kiye.
+
+
+NAYA (v19)
+- Candle bug fix: Poetry Sync ab default OFF hai (checkbox "rsyncT"). Har template apna scene dikhata hai. Lexicon se galat shabd (diya, chand, god) hata diye.
+- Realistic 1.0 ke 30 templates ab alag scene-tint/flip ke saath, koi do same nahi.
+- Realistic 2.0: 12 naye real scenes + 48 naye templates (Realistic tab -> 1.0 / 2.0 switch).
+- Lyrics auto-format: har line ka pehla akshar Capital, aakhri , . ; : hata deta hai (auto caption aur apni lyrics dono me). Checkbox "Auto format".
+- Auto caption: AI spelling polish ab line-boundary chunks aur pichhle context ke saath chalta hai.
+- UI: desktop par left icon rail + stage + inspector, mobile par bottom dock. Cards collapse ho sakte hain. Duplicate cards hataye/move kiye.
