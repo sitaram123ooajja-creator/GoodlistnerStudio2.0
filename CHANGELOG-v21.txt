@@ -1,0 +1,24 @@
+GOOD LISTNER STUDIO - CHANGELOG v21 (Premium Animated Stickers)
+================================================================
+Base: v19 (195 templates untouched). Nothing was deleted; old projects still load.
+
+NEW
+- Stickers tab (tab + mobile dock) with: categories, SEARCH, drag-and-drop to canvas, drag files to upload, layer list (select / hide), per-sticker timeline, inspector.
+- Library: 16 ORIGINAL cartoon SVG characters (teddy x4, cats x2, puppies x2, love couple, rose, sunflower, daisy, glossy heart, flying hearts, crying face, laughing face),
+  129 3D emoji stickers (Fluent Emoji, MIT), 12 code-drawn vector stickers, 7 combo stickers, user uploads (PNG / WebP / GIF / SVG / JPG, animated GIF/WebP in Chrome/Edge).
+- Engine: every sticker has start/end, X, Y, size, Scale X, Scale Y, rotation, opacity, flip, z-order, hide.
+  Entrance presets: Pop, Bounce, Elastic, Fade, Slide.  Idle presets: Float, Swing, Bounce, Pulse, Shake, Elastic, Pop.  Exit shrink+fade.
+  Keyframes (all properties per keyframe) with easing: In-Out, Linear, Out, In, Back, Bounce, Elastic, Hold(step), Custom cubic-bezier (editable, with curve preview).
+  Auto-key: moving / editing a keyframed sticker at the playhead creates a keyframe.
+- Sections: Video, Intro, Hook-trailer, Outro each have their own independent sticker timeline.
+- Rendering: stkDraw(section, time) is called inside the existing frame() (main branch after foreground motion graphics; intro/outro/hook branch after the scene).
+  Animation is a pure function of the timestamp, so preview == MP4 export (same canvas). No DOM animation, no Lottie, no external library.
+- 10 ready presets per section (Love Story, Teddy Hug, Dard-e-Dil, Party, Dance Floor, Cute Pets, Romantic Roses, Music Vibes, Magic Sparkle, Shabaash).
+- Project save/load: stickers, keyframes, hidden state, uploaded stickers (embedded) and a project thumbnail (shown after loading). Old projects (without stickers) load unchanged.
+- Offline: sw.js cache gl-v21, 129 webp + 16 svg precached, webp added to cache-first types.
+- Selection box is a DOM overlay (never drawn on canvas), so it never appears in export or thumbnails.
+
+CHANGED FILES
+- index.html (sticker engine + UI; 3 one-line hooks into frame(); project save/load patch; tab/dock entries; export waits for sticker images)
+- sw.js (cache gl-v21 + sticker assets)   - README.txt   - STICKER-LICENSES.txt   - new folder stickers/ (webp) and stickers/svg/
+- Existing 24 emoji "sticker" motion-graphics (MGFF.sticker) are untouched.
