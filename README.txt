@@ -127,3 +127,21 @@ NAYA (v19)
 - Lyrics auto-format: har line ka pehla akshar Capital, aakhri , . ; : hata deta hai (auto caption aur apni lyrics dono me). Checkbox "Auto format".
 - Auto caption: AI spelling polish ab line-boundary chunks aur pichhle context ke saath chalta hai.
 - UI: desktop par left icon rail + stage + inspector, mobile par bottom dock. Cards collapse ho sakte hain. Duplicate cards hataye/move kiye.
+
+NAYA (v20) - STICKERS
+- Naya "🧸 Stickers" tab: 129 premium 3D cartoon stickers (teddy, cats, puppies, hearts, roses, dancing, crying, reactions), 12 code-drawn vector stickers, 8 combo stickers (Romantic Couple, Teddy Love, Dancing Duo ...), aur apne PNG / WebP / GIF / SVG upload.
+- Har sticker ka apna independent timeline track (caption timeline se alag): start/end, X/Y, size, rotation, opacity, flip, keyframes + easing, Pop/Bounce/Elastic/Fade/Slide entrance, Float/Swing/Bounce/Pulse/Elastic/Pop idle, Duplicate, Delete, Aage/Peeche.
+- Video, Intro, Hook aur Outro - chaaron sections ke apne stickers. Canvas par sticker ko seedha drag kar sakte hain. 10 ready presets.
+- Export MP4 me stickers preview jaise hi aate hain. Project save/load me stickers (aur upload kiye hue stickers) bhi save hote hain. Offline kaam karta hai.
+- GITHUB UPLOAD: zip extract karein aur "stickers" folder samet SAARI files upload karein.
+- Licence: stickers/ = Microsoft Fluent Emoji (MIT). Dekhein STICKER-LICENSES.txt.
+
+
+NAYA (v21) - PREMIUM STICKERS
+- 16 original cartoon SVG characters (teddy, cats, puppies, couples, rose, flowers, crying/laughing) + 129 3D emoji stickers + vector + combo + apne uploads.
+- Sticker search, canvas par drag-and-drop, layer list (hide/show), per-sticker timeline.
+- Keyframes: X, Y, size, Scale X/Y, rotation, opacity + easing (In-Out, Out, In, Back, Bounce, Elastic, Hold, Custom bezier curve).
+- Presets: Pop, Bounce, Elastic, Fade, Slide (entrance) + Float, Swing, Bounce, Pulse, Shake, Elastic, Pop (idle).
+- Video, Intro, Hook, Outro sabme stickers; MP4 export me same frame() se aate hain.
+- Project save: stickers + uploaded stickers + project thumbnail. Service worker cache gl-v21 (offline).
+- GITHUB UPLOAD: zip extract karke "stickers" folder (aur uske andar "svg" folder) samet SAARI files upload karein.

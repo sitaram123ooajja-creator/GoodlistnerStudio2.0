@@ -1,0 +1,37 @@
+GOOD LISTNER STUDIO - TEST REPORT v21   (headless Chromium via Playwright, 2026-12-26)
+=====================================================================================
+Honest scope: automated browser tests on a Linux sandbox. NOT tested: real phones, real Groq transcription accuracy, real music with beat-reactive effects.
+
+1. Regression (existing features)
+   t30  template-option validation .......... 195 templates, bad: []              PASS
+   t18  template list / realistic ........... 195 templates, bad: []              PASS
+   t12  motion / look / overlays ............ ok, 48 Realistic 2.0 templates     PASS
+   t22  library / folder save ............... ok, no errors                       PASS
+   t41  mobile layout ....................... no horizontal scroll (main, thumb, intro)  PASS
+   No gsk_ API key in any shipped file (grep clean).
+
+2. Sticker functional tests (s1, s2, s5, s7, timeline drag)
+   - Add from library / upload PNG, GIF (6 frames decoded), SVG ............ PASS
+   - Search ("cry" -> 7 hits, "teddy" -> 6), drag-and-drop onto canvas ...... PASS
+   - Inspector edits incl. Scale X/Y, Shake, keyframes, custom bezier ....... PASS
+   - Canvas drag creates keyframe; interpolation midpoint correct ........... PASS
+   - Timeline: select, move bar (1.0 -> 1.93 s), resize, playhead seek ...... PASS
+   - Duplicate, delete, hide/show, layer list ............................... PASS
+   - Project save -> wipe storage -> load: items, keyframes, hidden flag, uploaded PNG and thumbnail restored; old v1 project loads PASS
+   - Offline: service worker cached 145 sticker files; stickers load with network off PASS
+
+3. Real MP4 export, 1920x1080, hook + intro + main (6 s video, 6 overlapping stickers incl. keyframes/shake/bezier/uploaded GIF+PNG) + outro
+   Engine used in this sandbox: "standard (MediaRecorder)" -> H.264 video + Opus audio, 20.6 s.
+   - Stickers visible in exported hook, intro, main and outro frames ............................ PASS
+   - Preview-vs-export (full canvas snapshot taken during export vs best matching exported frame, 480x270):
+       hook   mean abs diff 1.4-5.7 (codec noise)   intro 0.6-3.8   outro 0.6-3.7   -> exported frames equal the preview canvas
+       main   diff ~11-13: sticker positions/animation visually identical, but the recorder did not keep the exact render instant
+              (frames dropped on this slow sandbox, caption/flare a few frames apart). Not a sticker issue; see limits.
+   - Audio sync: video/audio duration with stickers 20.645 / 20.661 s; same project without stickers 20.688 / 20.602 s (differences are recorder jitter, same range).
+
+4. Known limits (please read)
+   - The "Pro Clean" WebCodecs encoder (frame-exact) needs a real Chrome/Edge; headless sandbox lacks it, so only the MediaRecorder engine was exercised. Same frame() feeds both.
+   - Keyframes store all properties together (X/Y/size/scaleX/scaleY/rotation/opacity); there are no separate per-property lanes.
+   - Original SVG art is cartoon-3D style made with gradients; it is not hand-painted studio art.
+   - Animated GIF/WebP uploads animate only in Chrome/Edge (ImageDecoder); other browsers show the first frame.
+   - Lottie was not used (no dependency added).
