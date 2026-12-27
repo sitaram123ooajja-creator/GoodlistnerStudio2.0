@@ -1,0 +1,28 @@
+TEST REPORT v22 (headless Chromium 'Playwright', sandbox)
+=========================================================
+1. Preset motion numbers (deterministic, same timestamp = same output): PASS
+   Jump and Land: t=0.1s squash (sx1.09/sy0.87), t=0.3s stretch + height, landing at ~0.45s. Spin/Fly/Zoom/Heartbeat verified.
+2. Keyframe loop / ping-pong / speed 2x numeric check: PASS
+3. All 35 original SVG + earlier stickers render on canvas: PASS (contact sheet checked by eye)
+4. Real MP4 export (MediaRecorder engine, hook + intro + main + outro, 10+ overlapping stickers, uploaded PNG/GIF, keyframes, bezier, new presets).
+   Full canvas of exported video compared with preview snapshots (best matching frame, 480px, mean abs diff 0-255):
+   - 16:9 1920x1080: main 3.7, hook 5.0, intro 3.3, outro 2.5
+   - 1:1  1080x1080: main 6.9, hook 3.2, intro 2.8, outro 3.0
+   - 9:16 1080x1920: hook 1.1, intro 2.7, outro 2.8; main 29 only because the first snapshots land on the hook->main crossfade
+     (steady-state main frames: 1.7 and 10.8). Visual side-by-side at t=4.54s: sticker positions/poses match; difference is about one frame of timing drift.
+   Frames recorded by MediaRecorder are sometimes dropped in this slow sandbox, so exact-instant frames are not always present.
+5. Project save -> wipe -> load: stickers, keyframes, hidden flag, uploaded PNG, thumbnail restored; old v1 project loads: PASS
+   kloop/kspd/presets survive export/import round trip: PASS
+6. Thumbnail with stickers ON differs from OFF (stickers drawn): PASS
+7. Offline: service worker cached 164 sticker files, page + stickers load with network off: PASS
+8. Mobile 390px: no horizontal scroll: PASS
+9. Regression: 195 templates (bad []), t12 (48), t22, t41, t18: PASS
+10. Key leak check (gsk_ grep): clean.
+
+NOT TESTED / HONEST LIMITS
+- "Pro Clean" WebCodecs export engine could not run in the headless sandbox; only the MediaRecorder engine was exercised. Please export one video on your own Chrome and check.
+- Audio sync: durations audio/video matched in v21 test (20.645 / 20.661 s); not re-measured per resolution in v22.
+- Real phone speed, Groq caption accuracy, beat-reactive effects with real music untested.
+- Characters are glossy cartoon-3D drawn in SVG code, not studio-painted 3D renders.
+- GIF/WebP animation uploads work only in Chrome/Edge (ImageDecoder). No Lottie used.
+- Keyframes are one set for all properties (no separate lane per property).

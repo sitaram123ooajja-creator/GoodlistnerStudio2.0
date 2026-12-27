@@ -1,12 +1,16 @@
-STICKER ASSET LICENCES - GOOD LISTNER STUDIO (v21)
+STICKER ASSET LICENCES - GOOD LISTNER STUDIO (v22)
 =================================================
 
-1) ORIGINAL CHARACTER STICKERS  (folder: stickers/svg/, 16 files)
-   teddy-classic, teddy-heart, teddy-cry, teddy-couple, cat-orange, cat-cry, puppy-golden, puppy-sad,
-   couple-love, rose-red, sunflower, daisy-pink, heart-glossy, hearts-flying, face-cry, face-laugh
-   Author: created for Good Listner Studio (original vector artwork written as SVG code, generator script mksvg.py is not shipped).
+1) ORIGINAL CHARACTER STICKERS  (folder: stickers/svg/, 35 files)
+   Teddy: teddy-classic, teddy-heart, teddy-cry, teddy-couple, teddy-laugh, teddy-sleep, teddy-party
+   Pets: cat-orange, cat-cry, cat-love, cat-sleep, puppy-golden, puppy-sad, bunny-classic, bunny-heart, bunny-cry
+   Romance & flowers: couple-love, rose-red, sunflower, daisy-pink, heart-glossy, hearts-flying
+   Reactions: face-cry, face-laugh, face-love, face-wow, face-angry, face-sleep, face-wink, face-cool, face-shy
+   Festival: diya, gift-box, lantern, fireworks
+   Author: created for Good Listner Studio (original vector artwork written as SVG code; generator scripts are not shipped).
    Licence: owned by Krishna Chourasiya / Good Listner Studio. No third-party artwork or characters were copied or traced.
    Free for commercial use inside your own videos.
+   Full per-file list (path, category, licence, attribution, source): ASSET-MANIFEST.json / ASSET-MANIFEST.csv
 
 2) CODE-DRAWN VECTOR STICKERS (12) and COMBO STICKERS (7)
    Drawn by code inside index.html (vecMake / comboMake). Original work. Combo stickers re-arrange the Fluent Emoji images below.

@@ -1,0 +1,22 @@
+GOOD LISTNER STUDIO - CHANGELOG v22 (Premium 3D Sticker Engine upgrade, on top of v21)
+=====================================================================================
+Koi purana feature hataya nahi gaya. 195 templates, captions, intro/hook/outro, export sab waise hi.
+
+NAYA
+1. 19 naye original 3D-style characters (ab total 35 original SVG):
+   bunny-classic / bunny-heart / bunny-cry, cat-love (heart eyes), cat-sleep, teddy-laugh / teddy-sleep / teddy-party,
+   reactions: face-love, face-wow, face-angry, face-sleep, face-wink, face-cool, face-shy,
+   festival: diya, gift-box, lantern, fireworks.
+2. Naye entrance presets: Zoom In, Jump and Land (anticipation + stretch + squash on landing), Spin In, Fly In (overshoot).
+   Naya idle preset: Heartbeat (double-beat).
+3. "Animation preset" dropdown (10 naam wale presets): Bounce In, Elastic Pop, Smooth Float, Swing, Shake, Zoom In,
+   Jump and Land, Spin In, Heartbeat, Fly In. Ek click me entrance + idle set ho jata hai.
+4. Keyframes ke liye Loop / Ping-pong aur Keyframe speed % (25-400). Project save me bhi jata hai.
+5. Cover Thumbnail tab me ab "Stickers thumbnail me dikhao" checkbox (default ON). Project-save thumbnail me pehle se stickers the.
+6. ASSET-MANIFEST.json / .csv: har asset ka path, category, licence, attribution, source (167 rows).
+7. Memory control: animated GIF/WebP ka total decoded-frame budget (~48M pixel), delete kiye sticker ki images memory se free.
+8. Per-frame allocation kam: sticker position/animation calculation ab reuse hoti hai (naye object nahi bante).
+
+SAME PIPELINE
+Preview aur MP4 export dono ek hi stkProps/stkAnim/stkDraw (timestamp based) use karte hain. Koi DOM animation nahi.
+Service worker cache: gl-v22 (129 emoji webp + 35 SVG precache, offline chalta hai).

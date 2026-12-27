@@ -1,0 +1,1505 @@
+[
+ {
+  "path": "stickers/svg/teddy-classic.svg",
+  "id": "g:teddy-classic",
+  "name": "Teddy Bear",
+  "category": "Teddy bears",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/teddy-heart.svg",
+  "id": "g:teddy-heart",
+  "name": "Teddy with Heart",
+  "category": "Teddy bears",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/teddy-cry.svg",
+  "id": "g:teddy-cry",
+  "name": "Crying Teddy",
+  "category": "Teddy bears",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/teddy-couple.svg",
+  "id": "g:teddy-couple",
+  "name": "Teddy Couple",
+  "category": "Teddy bears",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/cat-orange.svg",
+  "id": "g:cat-orange",
+  "name": "Orange Cat",
+  "category": "Kittens",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/cat-cry.svg",
+  "id": "g:cat-cry",
+  "name": "Crying Cat",
+  "category": "Kittens",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/puppy-golden.svg",
+  "id": "g:puppy-golden",
+  "name": "Golden Puppy",
+  "category": "Puppies",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/puppy-sad.svg",
+  "id": "g:puppy-sad",
+  "name": "Sad Puppy",
+  "category": "Puppies",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/couple-love.svg",
+  "id": "g:couple-love",
+  "name": "Love Couple",
+  "category": "Romantic couples",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/rose-red.svg",
+  "id": "g:rose-red",
+  "name": "Red Rose",
+  "category": "Hearts & flowers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/sunflower.svg",
+  "id": "g:sunflower",
+  "name": "Sunflower",
+  "category": "Hearts & flowers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/daisy-pink.svg",
+  "id": "g:daisy-pink",
+  "name": "Daisy",
+  "category": "Hearts & flowers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/heart-glossy.svg",
+  "id": "g:heart-glossy",
+  "name": "Glossy Heart",
+  "category": "Hearts & flowers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/hearts-flying.svg",
+  "id": "g:hearts-flying",
+  "name": "Flying Hearts",
+  "category": "Hearts & flowers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-cry.svg",
+  "id": "g:face-cry",
+  "name": "Crying Face",
+  "category": "Emotional characters",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-laugh.svg",
+  "id": "g:face-laugh",
+  "name": "Laughing Face",
+  "category": "Happy & funny",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/bunny-classic.svg",
+  "id": "g:bunny-classic",
+  "name": "Bunny",
+  "category": "Bunny characters",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/bunny-heart.svg",
+  "id": "g:bunny-heart",
+  "name": "Bunny with Heart",
+  "category": "Bunny characters",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/bunny-cry.svg",
+  "id": "g:bunny-cry",
+  "name": "Crying Bunny",
+  "category": "Bunny characters",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/cat-love.svg",
+  "id": "g:cat-love",
+  "name": "Kitten Heart Eyes",
+  "category": "Kittens",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/cat-sleep.svg",
+  "id": "g:cat-sleep",
+  "name": "Sleepy Kitten",
+  "category": "Kittens",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/teddy-laugh.svg",
+  "id": "g:teddy-laugh",
+  "name": "Laughing Teddy",
+  "category": "Teddy bears",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/teddy-sleep.svg",
+  "id": "g:teddy-sleep",
+  "name": "Sleepy Teddy",
+  "category": "Teddy bears",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/teddy-party.svg",
+  "id": "g:teddy-party",
+  "name": "Party Teddy",
+  "category": "Teddy bears",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-love.svg",
+  "id": "g:face-love",
+  "name": "Heart Eyes Face",
+  "category": "Reaction stickers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-wow.svg",
+  "id": "g:face-wow",
+  "name": "Wow Face",
+  "category": "Reaction stickers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-angry.svg",
+  "id": "g:face-angry",
+  "name": "Angry Face",
+  "category": "Reaction stickers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-sleep.svg",
+  "id": "g:face-sleep",
+  "name": "Sleepy Face",
+  "category": "Reaction stickers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-wink.svg",
+  "id": "g:face-wink",
+  "name": "Wink Kiss Face",
+  "category": "Reaction stickers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-cool.svg",
+  "id": "g:face-cool",
+  "name": "Cool Face",
+  "category": "Reaction stickers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/face-shy.svg",
+  "id": "g:face-shy",
+  "name": "Shy Face",
+  "category": "Reaction stickers",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/diya.svg",
+  "id": "g:diya",
+  "name": "Diya",
+  "category": "Festival",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/gift-box.svg",
+  "id": "g:gift-box",
+  "name": "Gift Box",
+  "category": "Festival",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/lantern.svg",
+  "id": "g:lantern",
+  "name": "Lantern",
+  "category": "Festival",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/svg/fireworks.svg",
+  "id": "g:fireworks",
+  "name": "Fireworks",
+  "category": "Festival",
+  "license": "Original artwork (owned by Krishna Chourasiya / Good Listner Studio)",
+  "attribution": "Not required",
+  "source": "Created for Good Listner Studio (SVG code)"
+ },
+ {
+  "path": "stickers/teddy-bear.webp",
+  "id": "b:teddy-bear",
+  "name": "Teddy bear",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/cat-face.webp",
+  "id": "b:cat-face",
+  "name": "Cat face",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/cat-with-tears-of-joy.webp",
+  "id": "b:cat-with-tears-of-joy",
+  "name": "Cat with tears of joy",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/crying-cat.webp",
+  "id": "b:crying-cat",
+  "name": "Crying cat",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/kissing-cat.webp",
+  "id": "b:kissing-cat",
+  "name": "Kissing cat",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/cat-with-wry-smile.webp",
+  "id": "b:cat-with-wry-smile",
+  "name": "Cat with wry smile",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/dog-face.webp",
+  "id": "b:dog-face",
+  "name": "Dog face",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/panda.webp",
+  "id": "b:panda",
+  "name": "Panda",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/rabbit-face.webp",
+  "id": "b:rabbit-face",
+  "name": "Rabbit face",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/bear.webp",
+  "id": "b:bear",
+  "name": "Bear",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/koala.webp",
+  "id": "b:koala",
+  "name": "Koala",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/fox.webp",
+  "id": "b:fox",
+  "name": "Fox",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/unicorn.webp",
+  "id": "b:unicorn",
+  "name": "Unicorn",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/lion.webp",
+  "id": "b:lion",
+  "name": "Lion",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/penguin.webp",
+  "id": "b:penguin",
+  "name": "Penguin",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/hamster.webp",
+  "id": "b:hamster",
+  "name": "Hamster",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/baby-chick.webp",
+  "id": "b:baby-chick",
+  "name": "Baby chick",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/duck.webp",
+  "id": "b:duck",
+  "name": "Duck",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/butterfly.webp",
+  "id": "b:butterfly",
+  "name": "Butterfly",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/dove.webp",
+  "id": "b:dove",
+  "name": "Dove",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/honeybee.webp",
+  "id": "b:honeybee",
+  "name": "Honeybee",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/lady-beetle.webp",
+  "id": "b:lady-beetle",
+  "name": "Lady beetle",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/frog.webp",
+  "id": "b:frog",
+  "name": "Frog",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/pig-face.webp",
+  "id": "b:pig-face",
+  "name": "Pig face",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/tiger-face.webp",
+  "id": "b:tiger-face",
+  "name": "Tiger face",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/monkey-face.webp",
+  "id": "b:monkey-face",
+  "name": "Monkey face",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/see-no-evil-monkey.webp",
+  "id": "b:see-no-evil-monkey",
+  "name": "See-no-evil monkey",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/owl.webp",
+  "id": "b:owl",
+  "name": "Owl",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/dolphin.webp",
+  "id": "b:dolphin",
+  "name": "Dolphin",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/turtle.webp",
+  "id": "b:turtle",
+  "name": "Turtle",
+  "category": "3D emoji / animals",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/red-heart.webp",
+  "id": "b:red-heart",
+  "name": "Red heart",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/beating-heart.webp",
+  "id": "b:beating-heart",
+  "name": "Beating heart",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/revolving-hearts.webp",
+  "id": "b:revolving-hearts",
+  "name": "Revolving hearts",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/sparkling-heart.webp",
+  "id": "b:sparkling-heart",
+  "name": "Sparkling heart",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/heart-with-arrow.webp",
+  "id": "b:heart-with-arrow",
+  "name": "Heart with arrow",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/heart-with-ribbon.webp",
+  "id": "b:heart-with-ribbon",
+  "name": "Heart with ribbon",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/heart-on-fire.webp",
+  "id": "b:heart-on-fire",
+  "name": "Heart on fire",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/heart-hands.webp",
+  "id": "b:heart-hands",
+  "name": "Heart hands",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/heart-decoration.webp",
+  "id": "b:heart-decoration",
+  "name": "Heart decoration",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/kiss-mark.webp",
+  "id": "b:kiss-mark",
+  "name": "Kiss mark",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/bouquet.webp",
+  "id": "b:bouquet",
+  "name": "Bouquet",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/rose.webp",
+  "id": "b:rose",
+  "name": "Rose",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/tulip.webp",
+  "id": "b:tulip",
+  "name": "Tulip",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/sunflower.webp",
+  "id": "b:sunflower",
+  "name": "Sunflower",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/cherry-blossom.webp",
+  "id": "b:cherry-blossom",
+  "name": "Cherry blossom",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/hibiscus.webp",
+  "id": "b:hibiscus",
+  "name": "Hibiscus",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/wedding.webp",
+  "id": "b:wedding",
+  "name": "Wedding",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/ring.webp",
+  "id": "b:ring",
+  "name": "Ring",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/wrapped-gift.webp",
+  "id": "b:wrapped-gift",
+  "name": "Wrapped gift",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/love-you-gesture.webp",
+  "id": "b:love-you-gesture",
+  "name": "Love-you gesture",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/people-hugging.webp",
+  "id": "b:people-hugging",
+  "name": "People hugging",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/face-blowing-a-kiss.webp",
+  "id": "b:face-blowing-a-kiss",
+  "name": "Face blowing a kiss",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/man-in-tuxedo.webp",
+  "id": "b:man-in-tuxedo",
+  "name": "Man in tuxedo",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/person-with-veil.webp",
+  "id": "b:person-with-veil",
+  "name": "Person with veil",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/man-with-veil.webp",
+  "id": "b:man-with-veil",
+  "name": "Man with veil",
+  "category": "3D emoji / love",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/loudly-crying-face.webp",
+  "id": "b:loudly-crying-face",
+  "name": "Loudly crying face",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/crying-face.webp",
+  "id": "b:crying-face",
+  "name": "Crying face",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/smiling-face-with-tear.webp",
+  "id": "b:smiling-face-with-tear",
+  "name": "Smiling face with tear",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/face-holding-back-tears.webp",
+  "id": "b:face-holding-back-tears",
+  "name": "Face holding back tears",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/pleading-face.webp",
+  "id": "b:pleading-face",
+  "name": "Pleading face",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/smiling-face-with-hearts.webp",
+  "id": "b:smiling-face-with-hearts",
+  "name": "Smiling face with hearts",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/smiling-face-with-heart-eyes.webp",
+  "id": "b:smiling-face-with-heart-eyes",
+  "name": "Smiling face with heart-eyes",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/star-struck.webp",
+  "id": "b:star-struck",
+  "name": "Star-struck",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/hugging-face.webp",
+  "id": "b:hugging-face",
+  "name": "Hugging face",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/partying-face.webp",
+  "id": "b:partying-face",
+  "name": "Partying face",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/smiling-face-with-sunglasses.webp",
+  "id": "b:smiling-face-with-sunglasses",
+  "name": "Smiling face with sunglasses",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/face-with-tears-of-joy.webp",
+  "id": "b:face-with-tears-of-joy",
+  "name": "Face with tears of joy",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/sleeping-face.webp",
+  "id": "b:sleeping-face",
+  "name": "Sleeping face",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/smiling-face-with-halo.webp",
+  "id": "b:smiling-face-with-halo",
+  "name": "Smiling face with halo",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/kissing-face-with-closed-eyes.webp",
+  "id": "b:kissing-face-with-closed-eyes",
+  "name": "Kissing face with closed eyes",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/face-with-open-mouth.webp",
+  "id": "b:face-with-open-mouth",
+  "name": "Face with open mouth",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/face-screaming-in-fear.webp",
+  "id": "b:face-screaming-in-fear",
+  "name": "Face screaming in fear",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/face-with-steam-from-nose.webp",
+  "id": "b:face-with-steam-from-nose",
+  "name": "Face with steam from nose",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/smiling-face-with-horns.webp",
+  "id": "b:smiling-face-with-horns",
+  "name": "Smiling face with horns",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/face-with-spiral-eyes.webp",
+  "id": "b:face-with-spiral-eyes",
+  "name": "Face with spiral eyes",
+  "category": "3D emoji / faces",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/woman-dancing.webp",
+  "id": "b:woman-dancing",
+  "name": "Woman dancing",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/man-dancing.webp",
+  "id": "b:man-dancing",
+  "name": "Man dancing",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/performing-arts.webp",
+  "id": "b:performing-arts",
+  "name": "Performing arts",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/raising-hands.webp",
+  "id": "b:raising-hands",
+  "name": "Raising hands",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/clapping-hands.webp",
+  "id": "b:clapping-hands",
+  "name": "Clapping hands",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/folded-hands.webp",
+  "id": "b:folded-hands",
+  "name": "Folded hands",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/flexed-biceps.webp",
+  "id": "b:flexed-biceps",
+  "name": "Flexed biceps",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/victory-hand.webp",
+  "id": "b:victory-hand",
+  "name": "Victory hand",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/thumbs-up.webp",
+  "id": "b:thumbs-up",
+  "name": "Thumbs up",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/waving-hand.webp",
+  "id": "b:waving-hand",
+  "name": "Waving hand",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/ok-hand.webp",
+  "id": "b:ok-hand",
+  "name": "Ok hand",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/raised-fist.webp",
+  "id": "b:raised-fist",
+  "name": "Raised fist",
+  "category": "3D emoji / dance",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/party-popper.webp",
+  "id": "b:party-popper",
+  "name": "Party popper",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/confetti-ball.webp",
+  "id": "b:confetti-ball",
+  "name": "Confetti ball",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/balloon.webp",
+  "id": "b:balloon",
+  "name": "Balloon",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/fireworks.webp",
+  "id": "b:fireworks",
+  "name": "Fireworks",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/sparkler.webp",
+  "id": "b:sparkler",
+  "name": "Sparkler",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/sparkles.webp",
+  "id": "b:sparkles",
+  "name": "Sparkles",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/glowing-star.webp",
+  "id": "b:glowing-star",
+  "name": "Glowing star",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/star.webp",
+  "id": "b:star",
+  "name": "Star",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/crown.webp",
+  "id": "b:crown",
+  "name": "Crown",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/trophy.webp",
+  "id": "b:trophy",
+  "name": "Trophy",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/fire.webp",
+  "id": "b:fire",
+  "name": "Fire",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/collision.webp",
+  "id": "b:collision",
+  "name": "Collision",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/dizzy.webp",
+  "id": "b:dizzy",
+  "name": "Dizzy",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/rainbow.webp",
+  "id": "b:rainbow",
+  "name": "Rainbow",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/sun-with-face.webp",
+  "id": "b:sun-with-face",
+  "name": "Sun with face",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/cloud.webp",
+  "id": "b:cloud",
+  "name": "Cloud",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/diya-lamp.webp",
+  "id": "b:diya-lamp",
+  "name": "Diya lamp",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/birthday-cake.webp",
+  "id": "b:birthday-cake",
+  "name": "Birthday cake",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/ice-cream.webp",
+  "id": "b:ice-cream",
+  "name": "Ice cream",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/hot-beverage.webp",
+  "id": "b:hot-beverage",
+  "name": "Hot beverage",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/gem-stone.webp",
+  "id": "b:gem-stone",
+  "name": "Gem stone",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/ribbon.webp",
+  "id": "b:ribbon",
+  "name": "Ribbon",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/bell.webp",
+  "id": "b:bell",
+  "name": "Bell",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/megaphone.webp",
+  "id": "b:megaphone",
+  "name": "Megaphone",
+  "category": "3D emoji / party",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/musical-note.webp",
+  "id": "b:musical-note",
+  "name": "Musical note",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/musical-notes.webp",
+  "id": "b:musical-notes",
+  "name": "Musical notes",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/microphone.webp",
+  "id": "b:microphone",
+  "name": "Microphone",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/headphone.webp",
+  "id": "b:headphone",
+  "name": "Headphone",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/guitar.webp",
+  "id": "b:guitar",
+  "name": "Guitar",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/violin.webp",
+  "id": "b:violin",
+  "name": "Violin",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/drum.webp",
+  "id": "b:drum",
+  "name": "Drum",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/trumpet.webp",
+  "id": "b:trumpet",
+  "name": "Trumpet",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/saxophone.webp",
+  "id": "b:saxophone",
+  "name": "Saxophone",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/movie-camera.webp",
+  "id": "b:movie-camera",
+  "name": "Movie camera",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/clapper-board.webp",
+  "id": "b:clapper-board",
+  "name": "Clapper board",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/camera.webp",
+  "id": "b:camera",
+  "name": "Camera",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/selfie.webp",
+  "id": "b:selfie",
+  "name": "Selfie",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/speech-balloon.webp",
+  "id": "b:speech-balloon",
+  "name": "Speech balloon",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/thought-balloon.webp",
+  "id": "b:thought-balloon",
+  "name": "Thought balloon",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/zzz.webp",
+  "id": "b:zzz",
+  "name": "Zzz",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/money-bag.webp",
+  "id": "b:money-bag",
+  "name": "Money bag",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "stickers/anger-symbol.webp",
+  "id": "b:anger-symbol",
+  "name": "Anger symbol",
+  "category": "3D emoji / music",
+  "license": "MIT",
+  "attribution": "Copyright (c) Microsoft Corporation. MIT licence text kept in STICKER-LICENSES.txt",
+  "source": "https://github.com/microsoft/fluentui-emoji (resized to 256px, PNG to WebP)"
+ },
+ {
+  "path": "index.html (code)",
+  "id": "v:/c:",
+  "name": "vector stickers (12, drawn in index.html vecMake)",
+  "category": "Vector / Combo",
+  "license": "Original (code); combos re-arrange the MIT Fluent images",
+  "attribution": "Not required",
+  "source": "Good Listner Studio"
+ },
+ {
+  "path": "index.html (code)",
+  "id": "v:/c:",
+  "name": "combo stickers (7, comboMake)",
+  "category": "Vector / Combo",
+  "license": "Original (code); combos re-arrange the MIT Fluent images",
+  "attribution": "Not required",
+  "source": "Good Listner Studio"
+ },
+ {
+  "path": "(user device)",
+  "id": "u:*",
+  "name": "User uploads (PNG/WebP/GIF/SVG/JPG)",
+  "category": "Uploads",
+  "license": "Owned by the user",
+  "attribution": "User responsibility",
+  "source": "Stored in browser IndexedDB / project file"
+ }
+]

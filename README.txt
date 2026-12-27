@@ -145,3 +145,14 @@ NAYA (v21) - PREMIUM STICKERS
 - Video, Intro, Hook, Outro sabme stickers; MP4 export me same frame() se aate hain.
 - Project save: stickers + uploaded stickers + project thumbnail. Service worker cache gl-v21 (offline).
 - GITHUB UPLOAD: zip extract karke "stickers" folder (aur uske andar "svg" folder) samet SAARI files upload karein.
+
+=== NAYA (v22) - Premium Sticker upgrade ===
+Sticker tab me: 35 original characters (bunny, reactions, festival), "Animation preset" dropdown, keyframe Loop/Speed,
+thumbnail me stickers. Details: CHANGELOG-v22.txt, TEST-REPORT-v22.txt, ASSET-MANIFEST.json, STICKER-LICENSES.txt.
+
+Computer par chalane ke liye (offline test):
+  1) zip extract karein  2) folder me terminal kholein  3) python3 -m http.server 8000
+  4) browser me http://localhost:8000 kholein (Chrome/Edge best)
+GitHub Pages par upload:
+  1) GitHub repo me ZIP ke andar ki saari files (index.html bahar) upload karein  2) Settings > Pages > Branch: main / root > Save
+  3) Kuch minute baad https://<username>.github.io/<repo>/ khulega. Groq key site ke box me khud paste karein (file me nahi hai).
