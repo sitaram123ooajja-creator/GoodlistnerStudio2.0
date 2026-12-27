@@ -156,3 +156,8 @@ Computer par chalane ke liye (offline test):
 GitHub Pages par upload:
   1) GitHub repo me ZIP ke andar ki saari files (index.html bahar) upload karein  2) Settings > Pages > Branch: main / root > Save
   3) Kuch minute baad https://<username>.github.io/<repo>/ khulega. Groq key site ke box me khud paste karein (file me nahi hai).
+
+=== NAYA (v23) - GSAP ===
+Sticker tab > "GSAP Effects": floating hearts/flowers/sparkles, animated text (6 reveals), cinematic transitions (6).
+Sticker inspector: Entrance "GSAP Cartoon Bounce" / "GSAP Elastic Pop", Exit animation (GSAP), GSAP easings in keyframes.
+Licence note: GSAP-LICENSE-NOTE.txt. Details: CHANGELOG-v23.txt, TEST-REPORT-v23.txt.

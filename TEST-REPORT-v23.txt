@@ -1,0 +1,21 @@
+TEST REPORT v23 (GSAP integration) - headless Chromium, sandbox
+==============================================================
+1. GSAP 3.15.1 + CustomEase/CustomBounce/CustomWiggle load from local vendor/ (no CDN): PASS
+2. Determinism: same timestamp drawn after different seek orders (0.2 -> 4.5 -> 3.3 -> 1.7 ...) gives byte-identical pixels: PASS
+3. All 6 text reveals, 4 particle types, 6 transitions, GSAP bounce / elastic pop-in-out render (contact sheet checked by eye): PASS
+4. Inspector shows GSAP controls for every effect type (17 checks); library tab "GSAP Effects" (16 items) + search: PASS
+5. GSAP keyframe easing (gs:expo.inOut): numeric check PASS. Project save/load of text/particles/transition fields: PASS
+6. Performance bug found and fixed: Word Blur used canvas filter blur (400 ms/frame at 1080x1920) -> shadow-glow (0.7 ms).
+   Full demo scene (2 particle layers, 6 texts, 2 stickers, transition): ~35 ms/frame at 1080x1920 in software rendering.
+7. Real MP4 export (MediaRecorder engine) with GSAP layers in hook + intro + main + outro, compared with preview snapshots (best frame, mean diff 0-255):
+   - 9:16 1080x1920: main 6.2, hook 3.6, intro 5.8 (max 35.6 on a fast light-leak flash frame), outro 4.3
+   - 16:9 1920x1080: main 11.5 (max 16.9 = last frame of the clip where stickers are already fading out; MediaRecorder drops frames), hook 2.0, intro 5.9, outro 3.1
+   Side-by-side (intro): floating flowers, hearts, text and couple sticker identical in preview and exported MP4.
+8. Offline (service worker gl-v23, 164 sticker files + vendor files): PASS. Mobile 390px no horizontal scroll: PASS.
+9. Regression: 195 templates (bad []), sticker functions (keyframes, bezier, scale XY), old project load: PASS. gsk_ key grep: clean.
+
+NOT TESTED / LIMITS
+- "Pro Clean" WebCodecs engine could not run in the sandbox; only the MediaRecorder export engine was tested.
+- Audio sync not re-measured in v23. Phone speed, Groq accuracy, real beat effects not tested.
+- GSAP is not MIT: read GSAP-LICENSE-NOTE.txt (restriction on tools that let users build visual animations without code).
+- Global caption Keyframe tab still uses its own easings (GSAP easings are in the sticker keyframes).

@@ -1,0 +1,16 @@
+GSAP (GreenSock Animation Platform) - licence note
+===================================================
+Files: vendor/gsap.min.js (v3.15.1), vendor/CustomEase.min.js, vendor/CustomBounce.min.js, vendor/CustomWiggle.min.js
+Source: https://www.npmjs.com/package/gsap (unmodified; copyright headers kept inside each file)
+Licence: GreenSock Standard "No Charge" licence, https://gsap.com/standard-license (Webflow, effective April 30 2025).
+         Free, including commercial use. All plugins (incl. former Club plugins) are free. Not MIT / not open source.
+Cost: Rs 0. No paid plugin, no paid asset, no account, no CDN. Works offline (cached by sw.js).
+
+IMPORTANT RESTRICTION (read the licence yourself): "Prohibited Uses" include using GSAP "in tools that allow users to build
+visual animations without code" that compete with Webflow's animation tools, unless you have Webflow's written consent.
+How this project stays on the safe side:
+ - GSAP is used only as an engine for code-authored presets (bounce, elastic pop, text reveals, floating particles,
+   cinematic transitions) and as an easing library.
+ - The sticker keyframe editor / timeline / inspector is Good Listner's own code (not GSAP) and does not expose a GSAP timeline builder.
+ - If you ever want to expose GSAP as a user-editable visual animation builder, ask Webflow for written permission first.
+This note is not legal advice.

@@ -1,0 +1,18 @@
+GOOD LISTNER STUDIO - CHANGELOG v23 (GSAP integration, on top of v22)
+=====================================================================
+Koi purana feature hataya nahi gaya.
+
+GSAP 3.15.1 (free, local, offline) + CustomEase, CustomBounce, CustomWiggle. Details: GSAP-LICENSE-NOTE.txt
+Kaise kaam karta hai: har GSAP animation ek PAUSED timeline hai; frame() / export har frame par timeline.time(t) seek karta hai.
+GSAP ki apni ticker ya DOM animation final video me use nahi hoti, isliye preview aur MP4 export ek hi calculation se chalte hain.
+
+NAYA (Sticker tab)
+1. Cartoon Sticker Bounce (GSAP CustomBounce): gir kar chhalte hue squash & stretch. Entrance me "GSAP Cartoon Bounce".
+2. Elastic Pop-in aur Pop-out: Entrance "GSAP Elastic Pop", Exit animation (GSAP) = Back-in pop / Elastic pop out. Presets dropdown me bhi.
+3. Cinematic Transitions (library "GSAP Effects"): Cinematic Push+Fade, Letterbox Bars, Iris Wipe, Light Leak, Zoom Burst, Whip Pan.
+   Mode: Reveal / Cover / Dip. Start-End se timing. Intro, hook, main, outro sab me.
+4. Animated Text Reveal: Rise, Elastic Pop, Bounce Drop, Mask Slide, Typewriter, Word Blur-in. Text, color, font, outline, reveal time editable.
+5. Floating Hearts / Flowers / Sparkles / Love Mix: count, speed, naya random pattern. Seeded random, isliye har bar same.
+6. Advanced keyframes: har keyframe me GSAP easings (Power2, Expo, Circ, Sine, Back, Elastic, Bounce, Steps, Cinematic) + purane Loop / Ping-pong / Speed.
+
+Technical: sw.js cache gl-v23 (vendor files precached). Project save/load me naye layers (text, colors, count, seed, mode) save hote hain.
