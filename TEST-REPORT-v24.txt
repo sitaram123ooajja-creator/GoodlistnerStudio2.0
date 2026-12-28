@@ -1,0 +1,15 @@
+TEST REPORT v24 (honest)
+PASS (real browser tests, synthetic audio / UI):
+- GSAP: 16 library effects added by real clicks change canvas (video + audio-only); determinism after seek/replay;
+  speed/start/end/duration; sticker bounce rows; no console errors. (audio-only runs show ~2-3% baseline change from the visualizer)
+- Export (MediaRecorder engine) with GSAP effects in hook/intro/main/outro: completes, effects visible (earlier measured runs; re-run completed OK).
+- Onset snapping on synthetic voice (46 words, +-120ms jitter): mean error 55ms -> 6ms (clean speech), 16-21ms with music (92-96% within 50ms).
+  Vocal-focus profile: 16ms vs 21ms speech profile on wide-stereo music (small gain). Rap: 62->13ms. Quiet (-38dB): 55->7ms.
+- Waveform correlation with clean vocal: speech profile 0.73, music 0.28, vocal 0.28-0.36 on music mixes -> vocal-focus does NOT
+  clearly improve waveform similarity (centre-panned drums remain). Mono is skipped automatically.
+- polishOK reverts different words, accepts spelling variants (Latin + Devanagari). Repeated words kept in JSON import; low-prob words flagged.
+- Regression: 195 templates ok, no hscroll, offline cache gl-v24 ok, project save/load ok.
+NOT TESTED (cannot be tested here - no Groq/HuggingFace network, no real voice recordings):
+- Real Hindi/Hinglish/Urdu accuracy, singing (male/female), shayari, fast rap on real voices, vocals under real music, chorus on real audio.
+- Demucs / faster-whisper local tool (syntax-checked only). Pro Clean WebCodecs export. Caption-vs-voice sync in final MP4 on real speech.
+Please test with your own audio and report failures.

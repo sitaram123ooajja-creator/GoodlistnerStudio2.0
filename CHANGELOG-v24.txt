@@ -1,0 +1,10 @@
+v24 - GSAP full fix + vocal caption engine
+GSAP fixes (root causes): GSDEF was not on window (library effects got no defaults); particle sprites not preloaded;
+_full/_dur overrode explicit start/end. Added Duration field, speed now affects particles/transitions, Word Blur made fast,
+Layers panel no longer crashes on GSAP items.
+Captions: lyrics/title no longer in Whisper prompt unless "reference lyrics" checkbox ON; AI polish reverted when the
+word changes (phonetic check); 1.5s chunk overlap with core-window word keeping; repeated chorus no longer dropped by
+hallucination filter when loud; uncertain words (⚠) panel with play/edit/delete; Match-lyrics marks unheard words
+(optional drop); Urdu input/output; Hinglish->Hindi guarded converter; audio profiles auto/vocal/rap/quiet;
+stereo centre vocal-focus DSP; optional local Demucs+faster-whisper tool (tools/, UNTESTED); JSON import.
+SW cache gl-v24. Old projects load unchanged.
